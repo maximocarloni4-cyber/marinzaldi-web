@@ -154,5 +154,106 @@
       "text": "Tarjetas en cuotas sin interés y financiación Marinzaldi."
     }
   ],
-  "brands": []
+  "brands": [
+    {
+      "id": 1,
+      "name": "Drean",
+      "slug": "drean"
+    },
+    {
+      "id": 2,
+      "name": "Samsung",
+      "slug": "samsung"
+    },
+    {
+      "id": 3,
+      "name": "Whirlpool",
+      "slug": "whirlpool"
+    },
+    {
+      "id": 4,
+      "name": "Escorial",
+      "slug": "escorial"
+    },
+    {
+      "id": 5,
+      "name": "Sirena",
+      "slug": "sirena"
+    },
+    {
+      "id": 6,
+      "name": "BGH",
+      "slug": "bgh"
+    },
+    {
+      "id": 7,
+      "name": "Surrey",
+      "slug": "surrey"
+    },
+    {
+      "id": 8,
+      "name": "Volcan",
+      "slug": "volcan"
+    },
+    {
+      "id": 9,
+      "name": "Coppens",
+      "slug": "coppens"
+    },
+    {
+      "id": 10,
+      "name": "TCL",
+      "slug": "tcl"
+    },
+    {
+      "id": 11,
+      "name": "Noblex",
+      "slug": "noblex"
+    },
+    {
+      "id": 12,
+      "name": "JBL",
+      "slug": "jbl"
+    },
+    {
+      "id": 13,
+      "name": "Motorola",
+      "slug": "motorola"
+    },
+    {
+      "id": 14,
+      "name": "Stanley",
+      "slug": "stanley"
+    },
+    {
+      "id": 15,
+      "name": "Smartlife",
+      "slug": "smartlife"
+    },
+    {
+      "id": 16,
+      "name": "Philips",
+      "slug": "philips"
+    },
+    {
+      "id": 17,
+      "name": "Madesa",
+      "slug": "madesa"
+    },
+    {
+      "id": 18,
+      "name": "Koa Home",
+      "slug": "koa-home"
+    },
+    {
+      "id": 19,
+      "name": "Motomel",
+      "slug": "motomel"
+    },
+    {
+      "id": 20,
+      "name": "Bajaj",
+      "slug": "bajaj"
+    }
+  ]
 }

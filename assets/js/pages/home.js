@@ -61,7 +61,7 @@ export function init(ctx) {
   // Destacados
   const grid = $('[data-grid="featured"]');
   grid.innerHTML = skeletonCards(8);
-  const featured = products.filter((p) => p.extensions?.marinzaldi?.featured).slice(0, 8);
+  const featured = products.filter((p) => p.extensions?.marinzaldi?.featured).slice(0, 10);
   grid.innerHTML = featured.map((p) => productCard(p, { plans })).join('');
 
   // Por qué Marinzaldi

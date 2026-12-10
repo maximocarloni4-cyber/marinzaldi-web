@@ -6,26 +6,3069 @@
     "permalink": "producto.html?id=101",
     "short_description": "Heladera de 215 litros con freezer superior de 72 L, estantes de vidrio templado y luz LED.",
     "description": "<p>Una heladera compacta y rendidora para el uso diario: 143 litros de refrigerador y 72 litros de freezer en apenas 55 cm de ancho, ideal para cocinas donde cada centímetro cuenta.</p><p>Los estantes de vidrio templado soportan más peso y se limpian fácil, el cajón para frutas y verduras mantiene la frescura por más tiempo y la iluminación LED consume menos energía. Las puertas son reversibles, así que se adapta a cualquier ubicación.</p><ul><li>Sistema cíclico con descongelamiento manual del freezer.</li><li>Gas refrigerante R600a, más eficiente y amigable con el ambiente.</li><li>Eficiencia energética clase B.</li><li>Garantía oficial de 12 meses.</li></ul>",
-    "prices": { "price": "62369900", "regular_price": "70161890", "sale_price": "62369900", "currency_code": "ARS", "currency_minor_unit": 2 },
+    "prices": {
+      "price": "62369900",
+      "regular_price": "70161890",
+      "sale_price": "62369900",
+      "currency_code": "ARS",
+      "currency_minor_unit": 2
+    },
     "images": [],
-    "categories": [{ "id": 11, "name": "Heladeras y freezers", "slug": "heladeras-y-freezers" }],
-    "brands": [{ "id": 1, "name": "Drean", "slug": "drean" }],
+    "categories": [
+      {
+        "id": 11,
+        "name": "Heladeras y freezers",
+        "slug": "heladeras-y-freezers"
+      }
+    ],
+    "brands": [
+      {
+        "id": 1,
+        "name": "Drean",
+        "slug": "drean"
+      }
+    ],
     "attributes": [
-      { "name": "Capacidad total", "terms": [{ "name": "215 L" }] },
-      { "name": "Capacidad del refrigerador", "terms": [{ "name": "143 L" }] },
-      { "name": "Capacidad del freezer", "terms": [{ "name": "72 L" }] },
-      { "name": "Sistema de frío", "terms": [{ "name": "Cíclico" }] },
-      { "name": "Tipo de deshielo", "terms": [{ "name": "Manual" }] },
-      { "name": "Tecnología inverter", "terms": [{ "name": "No" }] },
-      { "name": "Eficiencia energética", "terms": [{ "name": "B" }] },
-      { "name": "Dimensiones (an × prof × al)", "terms": [{ "name": "54,9 × 56,8 × 141,2 cm" }] },
-      { "name": "Color", "terms": [{ "name": "Inox" }] },
-      { "name": "Voltaje", "terms": [{ "name": "220 V" }] },
-      { "name": "Modelo", "terms": [{ "name": "RZD215PVARX0" }] },
-      { "name": "Garantía", "terms": [{ "name": "12 meses" }] }
+      {
+        "name": "Capacidad total",
+        "terms": [
+          {
+            "name": "215 L"
+          }
+        ]
+      },
+      {
+        "name": "Capacidad del refrigerador",
+        "terms": [
+          {
+            "name": "143 L"
+          }
+        ]
+      },
+      {
+        "name": "Capacidad del freezer",
+        "terms": [
+          {
+            "name": "72 L"
+          }
+        ]
+      },
+      {
+        "name": "Sistema de frío",
+        "terms": [
+          {
+            "name": "Cíclico"
+          }
+        ]
+      },
+      {
+        "name": "Tipo de deshielo",
+        "terms": [
+          {
+            "name": "Manual"
+          }
+        ]
+      },
+      {
+        "name": "Tecnología inverter",
+        "terms": [
+          {
+            "name": "No"
+          }
+        ]
+      },
+      {
+        "name": "Eficiencia energética",
+        "terms": [
+          {
+            "name": "B"
+          }
+        ]
+      },
+      {
+        "name": "Dimensiones (an × prof × al)",
+        "terms": [
+          {
+            "name": "54,9 × 56,8 × 141,2 cm"
+          }
+        ]
+      },
+      {
+        "name": "Color",
+        "terms": [
+          {
+            "name": "Inox"
+          }
+        ]
+      },
+      {
+        "name": "Voltaje",
+        "terms": [
+          {
+            "name": "220 V"
+          }
+        ]
+      },
+      {
+        "name": "Modelo",
+        "terms": [
+          {
+            "name": "RZD215PVARX0"
+          }
+        ]
+      },
+      {
+        "name": "Garantía",
+        "terms": [
+          {
+            "name": "12 meses"
+          }
+        ]
+      }
     ],
     "is_in_stock": true,
     "low_stock_remaining": null,
-    "extensions": { "marinzaldi": { "sample": true, "featured": true } }
+    "extensions": {
+      "marinzaldi": {
+        "sample": true,
+        "featured": true
+      }
+    }
+  },
+  {
+    "id": 102,
+    "name": "Heladera No Frost Samsung 299 L inverter con dispenser RT29K577J",
+    "slug": "heladera-no-frost-samsung-299-l-inverter-con-dispenser-rt29k577j",
+    "permalink": "producto.html?id=102",
+    "short_description": "Heladera no frost de 299 litros con tecnología inverter, dispenser de agua y freezer superior.",
+    "description": "<p>Una heladera pensada para familias que buscan capacidad y bajo consumo. El sistema no frost evita la formación de escarcha, así que nunca hay que descongelar, y el compresor inverter ajusta su velocidad según la demanda para gastar menos energía.</p><p>El dispenser de agua integrado permite servir agua fría sin abrir la puerta, y el filtro desodorizador mantiene el interior sin olores.</p><ul><li>Eficiencia energética A+.</li><li>Cajón de verduras y porta huevos.</li><li>Puede convivir en cocinas de 60 cm de ancho.</li></ul>",
+    "prices": {
+      "price": "102999900",
+      "regular_price": "130999900",
+      "sale_price": "102999900",
+      "currency_code": "ARS",
+      "currency_minor_unit": 2
+    },
+    "images": [],
+    "categories": [
+      {
+        "id": 11,
+        "name": "Heladeras y freezers",
+        "slug": "heladeras-y-freezers"
+      }
+    ],
+    "brands": [
+      {
+        "id": 2,
+        "name": "Samsung",
+        "slug": "samsung"
+      }
+    ],
+    "attributes": [
+      {
+        "name": "Capacidad total",
+        "terms": [
+          {
+            "name": "299 L"
+          }
+        ]
+      },
+      {
+        "name": "Tipo de deshielo",
+        "terms": [
+          {
+            "name": "No frost"
+          }
+        ]
+      },
+      {
+        "name": "Tecnología inverter",
+        "terms": [
+          {
+            "name": "Sí"
+          }
+        ]
+      },
+      {
+        "name": "Freezer",
+        "terms": [
+          {
+            "name": "Superior"
+          }
+        ]
+      },
+      {
+        "name": "Dispenser de agua",
+        "terms": [
+          {
+            "name": "Sí"
+          }
+        ]
+      },
+      {
+        "name": "Eficiencia energética",
+        "terms": [
+          {
+            "name": "A+"
+          }
+        ]
+      },
+      {
+        "name": "Cantidad de puertas",
+        "terms": [
+          {
+            "name": "2"
+          }
+        ]
+      },
+      {
+        "name": "Dimensiones (an × al × prof)",
+        "terms": [
+          {
+            "name": "60 × 163,5 × 67,2 cm"
+          }
+        ]
+      },
+      {
+        "name": "Color",
+        "terms": [
+          {
+            "name": "Elegant inox"
+          }
+        ]
+      },
+      {
+        "name": "Voltaje",
+        "terms": [
+          {
+            "name": "220 V"
+          }
+        ]
+      },
+      {
+        "name": "Modelo",
+        "terms": [
+          {
+            "name": "RT29K577JS8"
+          }
+        ]
+      }
+    ],
+    "is_in_stock": true,
+    "low_stock_remaining": null,
+    "extensions": {
+      "marinzaldi": {
+        "sample": true,
+        "featured": true
+      }
+    }
+  },
+  {
+    "id": 103,
+    "name": "Heladera No Frost Whirlpool 407 L inverter WRM42MB",
+    "slug": "heladera-no-frost-whirlpool-407-l-inverter-wrm42mb",
+    "permalink": "producto.html?id=103",
+    "short_description": "Heladera de 407 litros con freezer superior, sistema no frost y compresor inverter.",
+    "description": "<p>La opción con más capacidad del catálogo: 407 litros totales para hacer las compras de la semana de una sola vez. El sistema no frost evita el hielo en el freezer y el compresor inverter mantiene la temperatura estable con menos consumo.</p><p>Su terminación inoxidable y blanca combina con cocinas modernas y clásicas.</p>",
+    "prices": {
+      "price": "89195100",
+      "regular_price": "98219800",
+      "sale_price": "89195100",
+      "currency_code": "ARS",
+      "currency_minor_unit": 2
+    },
+    "images": [],
+    "categories": [
+      {
+        "id": 11,
+        "name": "Heladeras y freezers",
+        "slug": "heladeras-y-freezers"
+      }
+    ],
+    "brands": [
+      {
+        "id": 3,
+        "name": "Whirlpool",
+        "slug": "whirlpool"
+      }
+    ],
+    "attributes": [
+      {
+        "name": "Capacidad total",
+        "terms": [
+          {
+            "name": "407 L"
+          }
+        ]
+      },
+      {
+        "name": "Tipo de deshielo",
+        "terms": [
+          {
+            "name": "No frost"
+          }
+        ]
+      },
+      {
+        "name": "Tecnología inverter",
+        "terms": [
+          {
+            "name": "Sí"
+          }
+        ]
+      },
+      {
+        "name": "Freezer",
+        "terms": [
+          {
+            "name": "Superior"
+          }
+        ]
+      },
+      {
+        "name": "Cantidad de puertas",
+        "terms": [
+          {
+            "name": "2"
+          }
+        ]
+      },
+      {
+        "name": "Color",
+        "terms": [
+          {
+            "name": "Inoxidable y blanco"
+          }
+        ]
+      },
+      {
+        "name": "Voltaje",
+        "terms": [
+          {
+            "name": "220 V"
+          }
+        ]
+      },
+      {
+        "name": "Modelo",
+        "terms": [
+          {
+            "name": "WRM42MB"
+          }
+        ]
+      }
+    ],
+    "is_in_stock": true,
+    "low_stock_remaining": null,
+    "extensions": {
+      "marinzaldi": {
+        "sample": true,
+        "featured": false
+      }
+    }
+  },
+  {
+    "id": 121,
+    "name": "Lavarropas Drean Next 6 kg inverter carga frontal LFDR0608LB0",
+    "slug": "lavarropas-drean-next-6-kg-inverter-carga-frontal-lfdr0608lb0",
+    "permalink": "producto.html?id=121",
+    "short_description": "Lavarropas automático de carga frontal, 6 kg, motor inverter, 800 rpm y 15 programas.",
+    "description": "<p>Un lavarropas de carga frontal compacto, ideal para hogares de una a tres personas. El motor inverter es más silencioso y eficiente, y el sistema de lavado europeo cuida las prendas con menos agua.</p><p>Los 15 programas cubren desde ropa de bebé hasta ropa de cama, con regulación de temperatura y de velocidad de centrifugado.</p><ul><li>Lavado rápido y función antiarrugas.</li><li>Bloqueo de panel y de puerta.</li><li>Tambor de acero inoxidable.</li></ul>",
+    "prices": {
+      "price": "63219900",
+      "regular_price": "79549900",
+      "sale_price": "63219900",
+      "currency_code": "ARS",
+      "currency_minor_unit": 2
+    },
+    "images": [],
+    "categories": [
+      {
+        "id": 12,
+        "name": "Lavarropas y secarropas",
+        "slug": "lavarropas-y-secarropas"
+      }
+    ],
+    "brands": [
+      {
+        "id": 1,
+        "name": "Drean",
+        "slug": "drean"
+      }
+    ],
+    "attributes": [
+      {
+        "name": "Capacidad de lavado",
+        "terms": [
+          {
+            "name": "6 kg"
+          }
+        ]
+      },
+      {
+        "name": "Tipo de carga",
+        "terms": [
+          {
+            "name": "Frontal"
+          }
+        ]
+      },
+      {
+        "name": "Velocidad de centrifugado",
+        "terms": [
+          {
+            "name": "800 rpm"
+          }
+        ]
+      },
+      {
+        "name": "Programas de lavado",
+        "terms": [
+          {
+            "name": "15"
+          }
+        ]
+      },
+      {
+        "name": "Tecnología inverter",
+        "terms": [
+          {
+            "name": "Sí"
+          }
+        ]
+      },
+      {
+        "name": "Temperatura del agua",
+        "terms": [
+          {
+            "name": "Fría, 30, 40 y 60 °C"
+          }
+        ]
+      },
+      {
+        "name": "Eficiencia energética",
+        "terms": [
+          {
+            "name": "A"
+          }
+        ]
+      },
+      {
+        "name": "Dimensiones (an × al × prof)",
+        "terms": [
+          {
+            "name": "59,5 × 85 × 50 cm"
+          }
+        ]
+      },
+      {
+        "name": "Peso",
+        "terms": [
+          {
+            "name": "62 kg"
+          }
+        ]
+      },
+      {
+        "name": "Color",
+        "terms": [
+          {
+            "name": "Blanco"
+          }
+        ]
+      },
+      {
+        "name": "Modelo",
+        "terms": [
+          {
+            "name": "LFDR0608LB0"
+          }
+        ]
+      }
+    ],
+    "is_in_stock": true,
+    "low_stock_remaining": null,
+    "extensions": {
+      "marinzaldi": {
+        "sample": true,
+        "featured": true
+      }
+    }
+  },
+  {
+    "id": 122,
+    "name": "Lavasecarropas Samsung 11 kg / 7 kg con IA WD11T504",
+    "slug": "lavasecarropas-samsung-11-kg-7-kg-con-ia-wd11t504",
+    "permalink": "producto.html?id=122",
+    "short_description": "Lava hasta 11 kg y seca hasta 7 kg en un solo equipo de carga frontal, con 14 programas.",
+    "description": "<p>Lavar y secar sin cambiar la ropa de máquina: este lavasecarropas resuelve el lavado de una familia numerosa y ahorra espacio en el lavadero.</p><p>La carga autoadaptativa ajusta agua y tiempo según la cantidad de ropa, y la función antiarrugas facilita el planchado.</p>",
+    "prices": {
+      "price": "179999900",
+      "regular_price": "199999900",
+      "sale_price": "179999900",
+      "currency_code": "ARS",
+      "currency_minor_unit": 2
+    },
+    "images": [],
+    "categories": [
+      {
+        "id": 12,
+        "name": "Lavarropas y secarropas",
+        "slug": "lavarropas-y-secarropas"
+      }
+    ],
+    "brands": [
+      {
+        "id": 2,
+        "name": "Samsung",
+        "slug": "samsung"
+      }
+    ],
+    "attributes": [
+      {
+        "name": "Capacidad de lavado",
+        "terms": [
+          {
+            "name": "11 kg"
+          }
+        ]
+      },
+      {
+        "name": "Capacidad de secado",
+        "terms": [
+          {
+            "name": "7 kg"
+          }
+        ]
+      },
+      {
+        "name": "Tipo de carga",
+        "terms": [
+          {
+            "name": "Frontal"
+          }
+        ]
+      },
+      {
+        "name": "Programas de lavado",
+        "terms": [
+          {
+            "name": "14"
+          }
+        ]
+      },
+      {
+        "name": "Carga autoadaptativa",
+        "terms": [
+          {
+            "name": "Sí"
+          }
+        ]
+      },
+      {
+        "name": "Lavado rápido",
+        "terms": [
+          {
+            "name": "Sí"
+          }
+        ]
+      },
+      {
+        "name": "Dimensiones (an × al × prof)",
+        "terms": [
+          {
+            "name": "60 × 85 × 73 cm"
+          }
+        ]
+      },
+      {
+        "name": "Peso",
+        "terms": [
+          {
+            "name": "70 kg"
+          }
+        ]
+      },
+      {
+        "name": "Color",
+        "terms": [
+          {
+            "name": "Blanco"
+          }
+        ]
+      },
+      {
+        "name": "Modelo",
+        "terms": [
+          {
+            "name": "WD11T504"
+          }
+        ]
+      }
+    ],
+    "is_in_stock": true,
+    "low_stock_remaining": 2,
+    "extensions": {
+      "marinzaldi": {
+        "sample": true,
+        "featured": false
+      }
+    }
+  },
+  {
+    "id": 131,
+    "name": "Cocina Escorial Candor S2 4 hornallas gas natural blanca",
+    "slug": "cocina-escorial-candor-s2-4-hornallas-gas-natural-blanca",
+    "permalink": "producto.html?id=131",
+    "short_description": "Cocina de pie con 4 hornallas, horno de 52,6 L con visor, grill y cajón parrilla.",
+    "description": "<p>Una cocina robusta y fácil de limpiar para el uso de todos los días. El horno de 52,6 litros con visor permite controlar la cocción sin abrir la puerta, y el grill a gas suma opciones para gratinar.</p><p>Viene preparada para gas natural.</p>",
+    "prices": {
+      "price": "41688600",
+      "regular_price": "43882800",
+      "sale_price": "41688600",
+      "currency_code": "ARS",
+      "currency_minor_unit": 2
+    },
+    "images": [],
+    "categories": [
+      {
+        "id": 13,
+        "name": "Cocinas y hornos",
+        "slug": "cocinas-y-hornos"
+      }
+    ],
+    "brands": [
+      {
+        "id": 4,
+        "name": "Escorial",
+        "slug": "escorial"
+      }
+    ],
+    "attributes": [
+      {
+        "name": "Cantidad de hornallas",
+        "terms": [
+          {
+            "name": "4"
+          }
+        ]
+      },
+      {
+        "name": "Capacidad del horno",
+        "terms": [
+          {
+            "name": "52,6 L"
+          }
+        ]
+      },
+      {
+        "name": "Puerta del horno",
+        "terms": [
+          {
+            "name": "Con visor"
+          }
+        ]
+      },
+      {
+        "name": "Grill",
+        "terms": [
+          {
+            "name": "A gas"
+          }
+        ]
+      },
+      {
+        "name": "Cajón parrilla",
+        "terms": [
+          {
+            "name": "Sí"
+          }
+        ]
+      },
+      {
+        "name": "Tipo de gas",
+        "terms": [
+          {
+            "name": "Gas natural"
+          }
+        ]
+      },
+      {
+        "name": "Eficiencia energética",
+        "terms": [
+          {
+            "name": "A"
+          }
+        ]
+      },
+      {
+        "name": "Color",
+        "terms": [
+          {
+            "name": "Blanco"
+          }
+        ]
+      },
+      {
+        "name": "Modelo",
+        "terms": [
+          {
+            "name": "Candor S2"
+          }
+        ]
+      }
+    ],
+    "is_in_stock": true,
+    "low_stock_remaining": null,
+    "extensions": {
+      "marinzaldi": {
+        "sample": true,
+        "featured": false
+      }
+    }
+  },
+  {
+    "id": 132,
+    "name": "Cocina Sirena multigas 4 hornallas con visor CG2025 blanca",
+    "slug": "cocina-sirena-multigas-4-hornallas-con-visor-cg2025-blanca",
+    "permalink": "producto.html?id=132",
+    "short_description": "Cocina multigas de 4 hornallas con horno de 48,8 L y puerta con visor.",
+    "description": "<p>Funciona con gas natural o envasado, una ventaja para quienes viven en zonas sin red o planean mudarse. Horno de 48,8 litros con visor y hornallas de eficiencia A.</p>",
+    "prices": {
+      "price": "43454800",
+      "regular_price": "45741900",
+      "sale_price": "43454800",
+      "currency_code": "ARS",
+      "currency_minor_unit": 2
+    },
+    "images": [],
+    "categories": [
+      {
+        "id": 13,
+        "name": "Cocinas y hornos",
+        "slug": "cocinas-y-hornos"
+      }
+    ],
+    "brands": [
+      {
+        "id": 5,
+        "name": "Sirena",
+        "slug": "sirena"
+      }
+    ],
+    "attributes": [
+      {
+        "name": "Cantidad de hornallas",
+        "terms": [
+          {
+            "name": "4"
+          }
+        ]
+      },
+      {
+        "name": "Capacidad del horno",
+        "terms": [
+          {
+            "name": "48,8 L"
+          }
+        ]
+      },
+      {
+        "name": "Puerta del horno",
+        "terms": [
+          {
+            "name": "Con visor"
+          }
+        ]
+      },
+      {
+        "name": "Tipo de gas",
+        "terms": [
+          {
+            "name": "Multigas (GN y GLP)"
+          }
+        ]
+      },
+      {
+        "name": "Encendido",
+        "terms": [
+          {
+            "name": "Manual"
+          }
+        ]
+      },
+      {
+        "name": "Eficiencia energética",
+        "terms": [
+          {
+            "name": "A"
+          }
+        ]
+      },
+      {
+        "name": "Color",
+        "terms": [
+          {
+            "name": "Blanco"
+          }
+        ]
+      },
+      {
+        "name": "Modelo",
+        "terms": [
+          {
+            "name": "CG2025"
+          }
+        ]
+      }
+    ],
+    "is_in_stock": true,
+    "low_stock_remaining": null,
+    "extensions": {
+      "marinzaldi": {
+        "sample": true,
+        "featured": false
+      }
+    }
+  },
+  {
+    "id": 211,
+    "name": "Aire acondicionado BGH split inverter frío/calor 4600 frigorías",
+    "slug": "aire-acondicionado-bgh-split-inverter-frio-calor-4600-frigorias",
+    "permalink": "producto.html?id=211",
+    "short_description": "Split inverter frío/calor de 4.600 frigorías con gas R-32, para ambientes grandes.",
+    "description": "<p>Pensado para livings y espacios amplios. La tecnología inverter regula la potencia de forma continua: llega rápido a la temperatura elegida y después la mantiene consumiendo menos.</p><p>Usa gas refrigerante R-32, más eficiente y con menor impacto ambiental. Coordinamos la instalación con técnicos matriculados.</p>",
+    "prices": {
+      "price": "128903400",
+      "regular_price": "141799900",
+      "sale_price": "128903400",
+      "currency_code": "ARS",
+      "currency_minor_unit": 2
+    },
+    "images": [],
+    "categories": [
+      {
+        "id": 21,
+        "name": "Aires acondicionados",
+        "slug": "aires-acondicionados"
+      }
+    ],
+    "brands": [
+      {
+        "id": 6,
+        "name": "BGH",
+        "slug": "bgh"
+      }
+    ],
+    "attributes": [
+      {
+        "name": "Capacidad",
+        "terms": [
+          {
+            "name": "4.600 frigorías"
+          }
+        ]
+      },
+      {
+        "name": "Tipo",
+        "terms": [
+          {
+            "name": "Split de pared"
+          }
+        ]
+      },
+      {
+        "name": "Climatización",
+        "terms": [
+          {
+            "name": "Frío / calor"
+          }
+        ]
+      },
+      {
+        "name": "Tecnología inverter",
+        "terms": [
+          {
+            "name": "Sí"
+          }
+        ]
+      },
+      {
+        "name": "Gas refrigerante",
+        "terms": [
+          {
+            "name": "R-32"
+          }
+        ]
+      },
+      {
+        "name": "Unidad interior (an × al × prof)",
+        "terms": [
+          {
+            "name": "97,5 × 30,8 × 21,8 cm"
+          }
+        ]
+      },
+      {
+        "name": "Color",
+        "terms": [
+          {
+            "name": "Blanco"
+          }
+        ]
+      },
+      {
+        "name": "Modelo",
+        "terms": [
+          {
+            "name": "BSI54WCRYS"
+          }
+        ]
+      }
+    ],
+    "is_in_stock": true,
+    "low_stock_remaining": null,
+    "extensions": {
+      "marinzaldi": {
+        "sample": true,
+        "featured": true
+      }
+    }
+  },
+  {
+    "id": 212,
+    "name": "Aire acondicionado Surrey split inverter frío/calor 3096 frigorías",
+    "slug": "aire-acondicionado-surrey-split-inverter-frio-calor-3096-frigorias",
+    "permalink": "producto.html?id=212",
+    "short_description": "Split inverter de 3.096 frigorías, silencioso (42 dB) y de alta eficiencia.",
+    "description": "<p>Ideal para dormitorios y ambientes de hasta 30 m² aproximadamente. Funciona a 42 dB, así que es apto para descansar, y su eficiencia en frío y calor lo vuelve una buena opción para todo el año.</p>",
+    "prices": {
+      "price": "109369900",
+      "regular_price": "149999900",
+      "sale_price": "109369900",
+      "currency_code": "ARS",
+      "currency_minor_unit": 2
+    },
+    "images": [],
+    "categories": [
+      {
+        "id": 21,
+        "name": "Aires acondicionados",
+        "slug": "aires-acondicionados"
+      }
+    ],
+    "brands": [
+      {
+        "id": 7,
+        "name": "Surrey",
+        "slug": "surrey"
+      }
+    ],
+    "attributes": [
+      {
+        "name": "Capacidad",
+        "terms": [
+          {
+            "name": "3.096 frigorías"
+          }
+        ]
+      },
+      {
+        "name": "Tipo",
+        "terms": [
+          {
+            "name": "Split de pared"
+          }
+        ]
+      },
+      {
+        "name": "Climatización",
+        "terms": [
+          {
+            "name": "Frío / calor"
+          }
+        ]
+      },
+      {
+        "name": "Tecnología inverter",
+        "terms": [
+          {
+            "name": "Sí"
+          }
+        ]
+      },
+      {
+        "name": "Gas refrigerante",
+        "terms": [
+          {
+            "name": "R-32"
+          }
+        ]
+      },
+      {
+        "name": "Nivel de ruido",
+        "terms": [
+          {
+            "name": "42 dB"
+          }
+        ]
+      },
+      {
+        "name": "Potencia frío / calor",
+        "terms": [
+          {
+            "name": "3,6 / 3,68 kW"
+          }
+        ]
+      },
+      {
+        "name": "Unidad interior (an × al × prof)",
+        "terms": [
+          {
+            "name": "87,5 × 38 × 28,5 cm"
+          }
+        ]
+      }
+    ],
+    "is_in_stock": true,
+    "low_stock_remaining": null,
+    "extensions": {
+      "marinzaldi": {
+        "sample": true,
+        "featured": false
+      }
+    }
+  },
+  {
+    "id": 221,
+    "name": "Calefactor Volcan tiro balanceado 3800 kcal multigas",
+    "slug": "calefactor-volcan-tiro-balanceado-3800-kcal-multigas",
+    "permalink": "producto.html?id=221",
+    "short_description": "Calefactor de tiro balanceado de 3.800 kcal/h, multigas, con válvula de seguridad.",
+    "description": "<p>El tiro balanceado toma el aire y elimina los gases hacia el exterior, por eso es la opción más segura para dormitorios y livings. Funciona con gas natural o envasado.</p>",
+    "prices": {
+      "price": "34999900",
+      "regular_price": "38699900",
+      "sale_price": "34999900",
+      "currency_code": "ARS",
+      "currency_minor_unit": 2
+    },
+    "images": [],
+    "categories": [
+      {
+        "id": 22,
+        "name": "Calefacción",
+        "slug": "calefaccion"
+      }
+    ],
+    "brands": [
+      {
+        "id": 8,
+        "name": "Volcan",
+        "slug": "volcan"
+      }
+    ],
+    "attributes": [
+      {
+        "name": "Potencia",
+        "terms": [
+          {
+            "name": "3.800 kcal/h"
+          }
+        ]
+      },
+      {
+        "name": "Tipo",
+        "terms": [
+          {
+            "name": "Tiro balanceado"
+          }
+        ]
+      },
+      {
+        "name": "Gas",
+        "terms": [
+          {
+            "name": "Multigas"
+          }
+        ]
+      },
+      {
+        "name": "Válvula de seguridad",
+        "terms": [
+          {
+            "name": "Sí"
+          }
+        ]
+      },
+      {
+        "name": "Regulador de presión",
+        "terms": [
+          {
+            "name": "Sí"
+          }
+        ]
+      },
+      {
+        "name": "Dimensiones (al × an × prof)",
+        "terms": [
+          {
+            "name": "63,5 × 18 × 50 cm"
+          }
+        ]
+      },
+      {
+        "name": "Color",
+        "terms": [
+          {
+            "name": "Gris oscuro"
+          }
+        ]
+      },
+      {
+        "name": "Modelo",
+        "terms": [
+          {
+            "name": "43716VN"
+          }
+        ]
+      }
+    ],
+    "is_in_stock": true,
+    "low_stock_remaining": null,
+    "extensions": {
+      "marinzaldi": {
+        "sample": true,
+        "featured": false
+      }
+    }
+  },
+  {
+    "id": 222,
+    "name": "Calefactor Coppens Uniqo 3500 tiro balanceado salida concéntrica",
+    "slug": "calefactor-coppens-uniqo-3500-tiro-balanceado-salida-concentrica",
+    "permalink": "producto.html?id=222",
+    "short_description": "Calefactor de 3.500 kcal/h para ambientes de hasta 26 m², eficiencia A.",
+    "description": "<p>Diseño delgado de solo 13 cm de profundidad y salida concéntrica, ideal cuando el espacio es justo. Dos niveles de potencia para adaptar el calor a cada momento.</p>",
+    "prices": {
+      "price": "31039900",
+      "regular_price": "32999800",
+      "sale_price": "31039900",
+      "currency_code": "ARS",
+      "currency_minor_unit": 2
+    },
+    "images": [],
+    "categories": [
+      {
+        "id": 22,
+        "name": "Calefacción",
+        "slug": "calefaccion"
+      }
+    ],
+    "brands": [
+      {
+        "id": 9,
+        "name": "Coppens",
+        "slug": "coppens"
+      }
+    ],
+    "attributes": [
+      {
+        "name": "Potencia",
+        "terms": [
+          {
+            "name": "3.500 kcal/h"
+          }
+        ]
+      },
+      {
+        "name": "Superficie recomendada",
+        "terms": [
+          {
+            "name": "Hasta 26 m²"
+          }
+        ]
+      },
+      {
+        "name": "Niveles de potencia",
+        "terms": [
+          {
+            "name": "2"
+          }
+        ]
+      },
+      {
+        "name": "Gas",
+        "terms": [
+          {
+            "name": "GN y GLP"
+          }
+        ]
+      },
+      {
+        "name": "Salida",
+        "terms": [
+          {
+            "name": "Concéntrica"
+          }
+        ]
+      },
+      {
+        "name": "Eficiencia energética",
+        "terms": [
+          {
+            "name": "A"
+          }
+        ]
+      },
+      {
+        "name": "Dimensiones (al × an × prof)",
+        "terms": [
+          {
+            "name": "61 × 50 × 13 cm"
+          }
+        ]
+      },
+      {
+        "name": "Modelo",
+        "terms": [
+          {
+            "name": "UNIQO35 TB"
+          }
+        ]
+      }
+    ],
+    "is_in_stock": false,
+    "low_stock_remaining": null,
+    "extensions": {
+      "marinzaldi": {
+        "sample": true,
+        "featured": false
+      }
+    }
+  },
+  {
+    "id": 311,
+    "name": "Smart TV Samsung 50\" 4K UHD 50U8000F",
+    "slug": "smart-tv-samsung-50-4k-uhd-50u8000f",
+    "permalink": "producto.html?id=311",
+    "short_description": "Televisor de 50 pulgadas con resolución 4K, sistema Tizen y asistente Bixby.",
+    "description": "<p>Imagen 4K nítida para series, películas y deportes, con todas las aplicaciones de streaming a mano en el sistema Tizen. Se conecta por Wi-Fi y Bluetooth, y se puede amurar con soporte VESA.</p>",
+    "prices": {
+      "price": "81599900",
+      "regular_price": "91799900",
+      "sale_price": "81599900",
+      "currency_code": "ARS",
+      "currency_minor_unit": 2
+    },
+    "images": [],
+    "categories": [
+      {
+        "id": 31,
+        "name": "Smart TV",
+        "slug": "smart-tv"
+      }
+    ],
+    "brands": [
+      {
+        "id": 2,
+        "name": "Samsung",
+        "slug": "samsung"
+      }
+    ],
+    "attributes": [
+      {
+        "name": "Tamaño de pantalla",
+        "terms": [
+          {
+            "name": "50\""
+          }
+        ]
+      },
+      {
+        "name": "Resolución",
+        "terms": [
+          {
+            "name": "4K UHD"
+          }
+        ]
+      },
+      {
+        "name": "Tipo de pantalla",
+        "terms": [
+          {
+            "name": "LED"
+          }
+        ]
+      },
+      {
+        "name": "Sistema operativo",
+        "terms": [
+          {
+            "name": "Tizen"
+          }
+        ]
+      },
+      {
+        "name": "Asistente",
+        "terms": [
+          {
+            "name": "Bixby"
+          }
+        ]
+      },
+      {
+        "name": "Wi-Fi",
+        "terms": [
+          {
+            "name": "Sí"
+          }
+        ]
+      },
+      {
+        "name": "Bluetooth",
+        "terms": [
+          {
+            "name": "Sí"
+          }
+        ]
+      },
+      {
+        "name": "Montaje VESA",
+        "terms": [
+          {
+            "name": "Sí"
+          }
+        ]
+      },
+      {
+        "name": "Modelo",
+        "terms": [
+          {
+            "name": "UN50U8000FGCZB"
+          }
+        ]
+      }
+    ],
+    "is_in_stock": true,
+    "low_stock_remaining": null,
+    "extensions": {
+      "marinzaldi": {
+        "sample": true,
+        "featured": true
+      }
+    }
+  },
+  {
+    "id": 312,
+    "name": "Smart TV TCL 50\" QLED Full HD Google TV 50S5K",
+    "slug": "smart-tv-tcl-50-qled-full-hd-google-tv-50s5k",
+    "permalink": "producto.html?id=312",
+    "short_description": "QLED de 50 pulgadas con Google TV, HDR10 y Dolby Audio.",
+    "description": "<p>La tecnología QLED ofrece colores más intensos que un LED convencional. Google TV reúne las plataformas en una sola pantalla y permite buscar contenido con la voz.</p>",
+    "prices": {
+      "price": "75153900",
+      "regular_price": "79999900",
+      "sale_price": "75153900",
+      "currency_code": "ARS",
+      "currency_minor_unit": 2
+    },
+    "images": [],
+    "categories": [
+      {
+        "id": 31,
+        "name": "Smart TV",
+        "slug": "smart-tv"
+      }
+    ],
+    "brands": [
+      {
+        "id": 10,
+        "name": "TCL",
+        "slug": "tcl"
+      }
+    ],
+    "attributes": [
+      {
+        "name": "Tamaño de pantalla",
+        "terms": [
+          {
+            "name": "50\""
+          }
+        ]
+      },
+      {
+        "name": "Resolución",
+        "terms": [
+          {
+            "name": "Full HD"
+          }
+        ]
+      },
+      {
+        "name": "Tipo de pantalla",
+        "terms": [
+          {
+            "name": "QLED"
+          }
+        ]
+      },
+      {
+        "name": "Sistema operativo",
+        "terms": [
+          {
+            "name": "Google TV"
+          }
+        ]
+      },
+      {
+        "name": "HDR",
+        "terms": [
+          {
+            "name": "HDR10"
+          }
+        ]
+      },
+      {
+        "name": "Audio",
+        "terms": [
+          {
+            "name": "Dolby Audio"
+          }
+        ]
+      },
+      {
+        "name": "Wi-Fi",
+        "terms": [
+          {
+            "name": "Sí"
+          }
+        ]
+      },
+      {
+        "name": "Bluetooth",
+        "terms": [
+          {
+            "name": "Sí"
+          }
+        ]
+      },
+      {
+        "name": "Modelo",
+        "terms": [
+          {
+            "name": "50S5K-F"
+          }
+        ]
+      }
+    ],
+    "is_in_stock": true,
+    "low_stock_remaining": null,
+    "extensions": {
+      "marinzaldi": {
+        "sample": true,
+        "featured": false
+      }
+    }
+  },
+  {
+    "id": 313,
+    "name": "Smart TV Noblex 50\" 4K Google TV DV50X8580",
+    "slug": "smart-tv-noblex-50-4k-google-tv-dv50x8580",
+    "permalink": "producto.html?id=313",
+    "short_description": "Televisor 4K de 50 pulgadas con Google TV, 3 HDMI y Google Assistant.",
+    "description": "<p>Una de las opciones 4K más accesibles del catálogo. Tiene 3 entradas HDMI, 2 USB y puerto Ethernet, para conectar consola, decodificador y barra de sonido sin cambiar cables.</p>",
+    "prices": {
+      "price": "66699900",
+      "regular_price": "91999900",
+      "sale_price": "66699900",
+      "currency_code": "ARS",
+      "currency_minor_unit": 2
+    },
+    "images": [],
+    "categories": [
+      {
+        "id": 31,
+        "name": "Smart TV",
+        "slug": "smart-tv"
+      }
+    ],
+    "brands": [
+      {
+        "id": 11,
+        "name": "Noblex",
+        "slug": "noblex"
+      }
+    ],
+    "attributes": [
+      {
+        "name": "Tamaño de pantalla",
+        "terms": [
+          {
+            "name": "50\""
+          }
+        ]
+      },
+      {
+        "name": "Resolución",
+        "terms": [
+          {
+            "name": "4K UHD"
+          }
+        ]
+      },
+      {
+        "name": "Sistema operativo",
+        "terms": [
+          {
+            "name": "Google TV"
+          }
+        ]
+      },
+      {
+        "name": "Asistente",
+        "terms": [
+          {
+            "name": "Google Assistant"
+          }
+        ]
+      },
+      {
+        "name": "Puertos HDMI",
+        "terms": [
+          {
+            "name": "3"
+          }
+        ]
+      },
+      {
+        "name": "Puertos USB",
+        "terms": [
+          {
+            "name": "2"
+          }
+        ]
+      },
+      {
+        "name": "Ethernet",
+        "terms": [
+          {
+            "name": "Sí"
+          }
+        ]
+      },
+      {
+        "name": "Wi-Fi y Bluetooth",
+        "terms": [
+          {
+            "name": "Sí"
+          }
+        ]
+      },
+      {
+        "name": "Modelo",
+        "terms": [
+          {
+            "name": "DV50X8580"
+          }
+        ]
+      }
+    ],
+    "is_in_stock": true,
+    "low_stock_remaining": null,
+    "extensions": {
+      "marinzaldi": {
+        "sample": true,
+        "featured": false
+      }
+    }
+  },
+  {
+    "id": 321,
+    "name": "Parlante portátil JBL Flip 6 rojo",
+    "slug": "parlante-portatil-jbl-flip-6-rojo",
+    "permalink": "producto.html?id=321",
+    "short_description": "Parlante Bluetooth resistente al agua, con 12 horas de batería y carga USB-C.",
+    "description": "<p>Compacto y resistente, para llevar al patio, la pileta o el club. Aguanta salpicaduras y polvo, y la batería dura hasta 12 horas de música.</p>",
+    "prices": {
+      "price": "16800000",
+      "regular_price": "24000000",
+      "sale_price": "16800000",
+      "currency_code": "ARS",
+      "currency_minor_unit": 2
+    },
+    "images": [],
+    "categories": [
+      {
+        "id": 32,
+        "name": "Audio",
+        "slug": "audio"
+      }
+    ],
+    "brands": [
+      {
+        "id": 12,
+        "name": "JBL",
+        "slug": "jbl"
+      }
+    ],
+    "attributes": [
+      {
+        "name": "Conectividad",
+        "terms": [
+          {
+            "name": "Bluetooth"
+          }
+        ]
+      },
+      {
+        "name": "Autonomía",
+        "terms": [
+          {
+            "name": "Hasta 12 h"
+          }
+        ]
+      },
+      {
+        "name": "Tiempo de carga",
+        "terms": [
+          {
+            "name": "2,5 h"
+          }
+        ]
+      },
+      {
+        "name": "Resistente al agua",
+        "terms": [
+          {
+            "name": "Sí"
+          }
+        ]
+      },
+      {
+        "name": "Entrada de carga",
+        "terms": [
+          {
+            "name": "USB-C"
+          }
+        ]
+      },
+      {
+        "name": "Batería",
+        "terms": [
+          {
+            "name": "Litio recargable"
+          }
+        ]
+      },
+      {
+        "name": "Color",
+        "terms": [
+          {
+            "name": "Rojo"
+          }
+        ]
+      }
+    ],
+    "is_in_stock": true,
+    "low_stock_remaining": null,
+    "extensions": {
+      "marinzaldi": {
+        "sample": true,
+        "featured": false
+      }
+    }
+  },
+  {
+    "id": 322,
+    "name": "Parlante portátil JBL Charge 6 45 W rojo",
+    "slug": "parlante-portatil-jbl-charge-6-45-w-rojo",
+    "permalink": "producto.html?id=322",
+    "short_description": "Parlante Bluetooth de 45 W con 28 horas de batería, certificación IP68 y asa.",
+    "description": "<p>Más potencia y más batería: 45 W de sonido y hasta 28 horas de uso. Es sumergible (IP68) y trae asa para transportarlo.</p>",
+    "prices": {
+      "price": "32499900",
+      "regular_price": "39999900",
+      "sale_price": "32499900",
+      "currency_code": "ARS",
+      "currency_minor_unit": 2
+    },
+    "images": [],
+    "categories": [
+      {
+        "id": 32,
+        "name": "Audio",
+        "slug": "audio"
+      }
+    ],
+    "brands": [
+      {
+        "id": 12,
+        "name": "JBL",
+        "slug": "jbl"
+      }
+    ],
+    "attributes": [
+      {
+        "name": "Potencia",
+        "terms": [
+          {
+            "name": "45 W RMS"
+          }
+        ]
+      },
+      {
+        "name": "Autonomía",
+        "terms": [
+          {
+            "name": "Hasta 28 h"
+          }
+        ]
+      },
+      {
+        "name": "Parlantes",
+        "terms": [
+          {
+            "name": "2"
+          }
+        ]
+      },
+      {
+        "name": "Resistencia",
+        "terms": [
+          {
+            "name": "IP68"
+          }
+        ]
+      },
+      {
+        "name": "Conectividad",
+        "terms": [
+          {
+            "name": "Bluetooth"
+          }
+        ]
+      },
+      {
+        "name": "Peso",
+        "terms": [
+          {
+            "name": "990 g"
+          }
+        ]
+      },
+      {
+        "name": "Color",
+        "terms": [
+          {
+            "name": "Rojo"
+          }
+        ]
+      }
+    ],
+    "is_in_stock": true,
+    "low_stock_remaining": 3,
+    "extensions": {
+      "marinzaldi": {
+        "sample": true,
+        "featured": true
+      }
+    }
+  },
+  {
+    "id": 331,
+    "name": "Celular Samsung Galaxy A26 5G 128 GB verde",
+    "slug": "celular-samsung-galaxy-a26-5g-128-gb-verde",
+    "permalink": "producto.html?id=331",
+    "short_description": "Smartphone 5G con pantalla Super AMOLED de 6,7\", cámara de 50 MP y batería de 5.000 mAh.",
+    "description": "<p>Pantalla grande y brillante para videos y redes, batería que acompaña todo el día y resistencia al agua y al polvo IP67. Compatible con 5G.</p>",
+    "prices": {
+      "price": "43546300",
+      "regular_price": "43546300",
+      "sale_price": "",
+      "currency_code": "ARS",
+      "currency_minor_unit": 2
+    },
+    "images": [],
+    "categories": [
+      {
+        "id": 33,
+        "name": "Celulares",
+        "slug": "celulares"
+      }
+    ],
+    "brands": [
+      {
+        "id": 2,
+        "name": "Samsung",
+        "slug": "samsung"
+      }
+    ],
+    "attributes": [
+      {
+        "name": "Almacenamiento",
+        "terms": [
+          {
+            "name": "128 GB"
+          }
+        ]
+      },
+      {
+        "name": "Red",
+        "terms": [
+          {
+            "name": "5G"
+          }
+        ]
+      },
+      {
+        "name": "Pantalla",
+        "terms": [
+          {
+            "name": "6,7\" Super AMOLED FHD+"
+          }
+        ]
+      },
+      {
+        "name": "Resolución",
+        "terms": [
+          {
+            "name": "1080 × 2340 px"
+          }
+        ]
+      },
+      {
+        "name": "Cámara principal",
+        "terms": [
+          {
+            "name": "50 MP"
+          }
+        ]
+      },
+      {
+        "name": "Batería",
+        "terms": [
+          {
+            "name": "5.000 mAh"
+          }
+        ]
+      },
+      {
+        "name": "Resistencia",
+        "terms": [
+          {
+            "name": "IP67"
+          }
+        ]
+      },
+      {
+        "name": "Peso",
+        "terms": [
+          {
+            "name": "200 g"
+          }
+        ]
+      },
+      {
+        "name": "Color",
+        "terms": [
+          {
+            "name": "Verde"
+          }
+        ]
+      }
+    ],
+    "is_in_stock": true,
+    "low_stock_remaining": null,
+    "extensions": {
+      "marinzaldi": {
+        "sample": true,
+        "featured": true
+      }
+    }
+  },
+  {
+    "id": 332,
+    "name": "Celular Motorola Moto G85 5G 256 GB 8 GB RAM",
+    "slug": "celular-motorola-moto-g85-5g-256-gb-8-gb-ram",
+    "permalink": "producto.html?id=332",
+    "short_description": "Moto G85 con pantalla pOLED de 6,7\", 256 GB de memoria y procesador Snapdragon 6s Gen 3.",
+    "description": "<p>Mucho espacio para fotos y aplicaciones (256 GB, ampliable con microSD hasta 1 TB) y 8 GB de RAM para usar varias apps a la vez sin demoras.</p>",
+    "prices": {
+      "price": "59999000",
+      "regular_price": "59999000",
+      "sale_price": "",
+      "currency_code": "ARS",
+      "currency_minor_unit": 2
+    },
+    "images": [],
+    "categories": [
+      {
+        "id": 33,
+        "name": "Celulares",
+        "slug": "celulares"
+      }
+    ],
+    "brands": [
+      {
+        "id": 13,
+        "name": "Motorola",
+        "slug": "motorola"
+      }
+    ],
+    "attributes": [
+      {
+        "name": "Almacenamiento",
+        "terms": [
+          {
+            "name": "256 GB"
+          }
+        ]
+      },
+      {
+        "name": "Memoria RAM",
+        "terms": [
+          {
+            "name": "8 GB"
+          }
+        ]
+      },
+      {
+        "name": "Red",
+        "terms": [
+          {
+            "name": "5G"
+          }
+        ]
+      },
+      {
+        "name": "Pantalla",
+        "terms": [
+          {
+            "name": "6,7\" pOLED Full HD+"
+          }
+        ]
+      },
+      {
+        "name": "Procesador",
+        "terms": [
+          {
+            "name": "Snapdragon 6s Gen 3 (2,3 GHz)"
+          }
+        ]
+      },
+      {
+        "name": "Tarjeta de memoria",
+        "terms": [
+          {
+            "name": "Hasta 1 TB"
+          }
+        ]
+      },
+      {
+        "name": "Color",
+        "terms": [
+          {
+            "name": "Gris"
+          }
+        ]
+      }
+    ],
+    "is_in_stock": true,
+    "low_stock_remaining": null,
+    "extensions": {
+      "marinzaldi": {
+        "sample": true,
+        "featured": false
+      }
+    }
+  },
+  {
+    "id": 411,
+    "name": "Termo Stanley Classic 950 ml con tapón cebador Black 2.0",
+    "slug": "termo-stanley-classic-950-ml-con-tapon-cebador-black-2-0",
+    "permalink": "producto.html?id=411",
+    "short_description": "Termo de acero inoxidable de 950 ml con tapón cebador, mantiene el agua caliente 24 horas.",
+    "description": "<p>El clásico para el mate: doble pared con vacío, tapón cebador para servir con precisión y manija para llevarlo a todos lados.</p>",
+    "prices": {
+      "price": "14700000",
+      "regular_price": "14700000",
+      "sale_price": "",
+      "currency_code": "ARS",
+      "currency_minor_unit": 2
+    },
+    "images": [],
+    "categories": [
+      {
+        "id": 41,
+        "name": "Termos y mates",
+        "slug": "termos-y-mates"
+      }
+    ],
+    "brands": [
+      {
+        "id": 14,
+        "name": "Stanley",
+        "slug": "stanley"
+      }
+    ],
+    "attributes": [
+      {
+        "name": "Capacidad",
+        "terms": [
+          {
+            "name": "950 ml"
+          }
+        ]
+      },
+      {
+        "name": "Conservación de temperatura",
+        "terms": [
+          {
+            "name": "Hasta 24 h"
+          }
+        ]
+      },
+      {
+        "name": "Material",
+        "terms": [
+          {
+            "name": "Acero inoxidable"
+          }
+        ]
+      },
+      {
+        "name": "Tapón",
+        "terms": [
+          {
+            "name": "Cebador"
+          }
+        ]
+      },
+      {
+        "name": "Manija",
+        "terms": [
+          {
+            "name": "Sí"
+          }
+        ]
+      },
+      {
+        "name": "Libre de BPA",
+        "terms": [
+          {
+            "name": "Sí"
+          }
+        ]
+      },
+      {
+        "name": "Color",
+        "terms": [
+          {
+            "name": "Black 2.0"
+          }
+        ]
+      }
+    ],
+    "is_in_stock": true,
+    "low_stock_remaining": null,
+    "extensions": {
+      "marinzaldi": {
+        "sample": true,
+        "featured": true
+      }
+    }
+  },
+  {
+    "id": 412,
+    "name": "Termo Stanley Mate System 800 ml negro",
+    "slug": "termo-stanley-mate-system-800-ml-negro",
+    "permalink": "producto.html?id=412",
+    "short_description": "Termo de 800 ml con sistema cebador Mate System, conserva la temperatura hasta 22 horas.",
+    "description": "<p>Diseñado especialmente para matear: el pico cebador permite servir el agua sin quemar la yerba. Cuerpo de acero inoxidable con doble pared al vacío.</p>",
+    "prices": {
+      "price": "15300000",
+      "regular_price": "20570000",
+      "sale_price": "15300000",
+      "currency_code": "ARS",
+      "currency_minor_unit": 2
+    },
+    "images": [],
+    "categories": [
+      {
+        "id": 41,
+        "name": "Termos y mates",
+        "slug": "termos-y-mates"
+      }
+    ],
+    "brands": [
+      {
+        "id": 14,
+        "name": "Stanley",
+        "slug": "stanley"
+      }
+    ],
+    "attributes": [
+      {
+        "name": "Capacidad",
+        "terms": [
+          {
+            "name": "800 ml"
+          }
+        ]
+      },
+      {
+        "name": "Conservación de temperatura",
+        "terms": [
+          {
+            "name": "Hasta 22 h"
+          }
+        ]
+      },
+      {
+        "name": "Material",
+        "terms": [
+          {
+            "name": "Acero inoxidable"
+          }
+        ]
+      },
+      {
+        "name": "Alto",
+        "terms": [
+          {
+            "name": "29,5 cm"
+          }
+        ]
+      },
+      {
+        "name": "Peso",
+        "terms": [
+          {
+            "name": "700 g"
+          }
+        ]
+      },
+      {
+        "name": "Libre de BPA",
+        "terms": [
+          {
+            "name": "Sí"
+          }
+        ]
+      },
+      {
+        "name": "Color",
+        "terms": [
+          {
+            "name": "Negro"
+          }
+        ]
+      }
+    ],
+    "is_in_stock": true,
+    "low_stock_remaining": null,
+    "extensions": {
+      "marinzaldi": {
+        "sample": true,
+        "featured": false
+      }
+    }
+  },
+  {
+    "id": 421,
+    "name": "Microondas Drean 20 L blanco HMD20ARBB0",
+    "slug": "microondas-drean-20-l-blanco-hmd20arbb0",
+    "permalink": "producto.html?id=421",
+    "short_description": "Microondas de mesa de 20 litros con 8 programas y descongelado por peso o tiempo.",
+    "description": "<p>Práctico para calentar, descongelar y cocinar platos simples. Tiene traba de seguridad para niños y luz interior.</p>",
+    "prices": {
+      "price": "17428100",
+      "regular_price": "22574900",
+      "sale_price": "17428100",
+      "currency_code": "ARS",
+      "currency_minor_unit": 2
+    },
+    "images": [],
+    "categories": [
+      {
+        "id": 42,
+        "name": "Pequeños electrodomésticos",
+        "slug": "pequenos-electrodomesticos"
+      }
+    ],
+    "brands": [
+      {
+        "id": 1,
+        "name": "Drean",
+        "slug": "drean"
+      }
+    ],
+    "attributes": [
+      {
+        "name": "Capacidad",
+        "terms": [
+          {
+            "name": "20 L"
+          }
+        ]
+      },
+      {
+        "name": "Programas",
+        "terms": [
+          {
+            "name": "8"
+          }
+        ]
+      },
+      {
+        "name": "Plato giratorio",
+        "terms": [
+          {
+            "name": "25,5 cm"
+          }
+        ]
+      },
+      {
+        "name": "Descongelado",
+        "terms": [
+          {
+            "name": "Por peso, por tiempo y rápido"
+          }
+        ]
+      },
+      {
+        "name": "Traba para niños",
+        "terms": [
+          {
+            "name": "Sí"
+          }
+        ]
+      },
+      {
+        "name": "Instalación",
+        "terms": [
+          {
+            "name": "De mesa"
+          }
+        ]
+      },
+      {
+        "name": "Color",
+        "terms": [
+          {
+            "name": "Blanco"
+          }
+        ]
+      },
+      {
+        "name": "Modelo",
+        "terms": [
+          {
+            "name": "HMD20ARBB0"
+          }
+        ]
+      }
+    ],
+    "is_in_stock": true,
+    "low_stock_remaining": null,
+    "extensions": {
+      "marinzaldi": {
+        "sample": true,
+        "featured": false
+      }
+    }
+  },
+  {
+    "id": 422,
+    "name": "Pava eléctrica Smartlife digital 1,7 L con control de temperatura",
+    "slug": "pava-electrica-smartlife-digital-1-7-l-con-control-de-temperatura",
+    "permalink": "producto.html?id=422",
+    "short_description": "Pava de acero inoxidable de 1,7 L y 1.850 W con 5 temperaturas, ideal para el mate.",
+    "description": "<p>Elegí la temperatura justa para el mate, el café o el té y la pava corta sola al llegar. Indicador de nivel de agua y luz de funcionamiento.</p>",
+    "prices": {
+      "price": "7599900",
+      "regular_price": "7999900",
+      "sale_price": "7599900",
+      "currency_code": "ARS",
+      "currency_minor_unit": 2
+    },
+    "images": [],
+    "categories": [
+      {
+        "id": 42,
+        "name": "Pequeños electrodomésticos",
+        "slug": "pequenos-electrodomesticos"
+      }
+    ],
+    "brands": [
+      {
+        "id": 15,
+        "name": "Smartlife",
+        "slug": "smartlife"
+      }
+    ],
+    "attributes": [
+      {
+        "name": "Capacidad",
+        "terms": [
+          {
+            "name": "1,7 L"
+          }
+        ]
+      },
+      {
+        "name": "Potencia",
+        "terms": [
+          {
+            "name": "1.850 W"
+          }
+        ]
+      },
+      {
+        "name": "Niveles de temperatura",
+        "terms": [
+          {
+            "name": "5"
+          }
+        ]
+      },
+      {
+        "name": "Corte automático",
+        "terms": [
+          {
+            "name": "Sí"
+          }
+        ]
+      },
+      {
+        "name": "Material",
+        "terms": [
+          {
+            "name": "Acero inoxidable"
+          }
+        ]
+      },
+      {
+        "name": "Voltaje",
+        "terms": [
+          {
+            "name": "220 V"
+          }
+        ]
+      },
+      {
+        "name": "Modelo",
+        "terms": [
+          {
+            "name": "SL-EKD1520"
+          }
+        ]
+      }
+    ],
+    "is_in_stock": true,
+    "low_stock_remaining": null,
+    "extensions": {
+      "marinzaldi": {
+        "sample": true,
+        "featured": false
+      }
+    }
+  },
+  {
+    "id": 431,
+    "name": "Secador de pelo Philips DryCare 2200 W iónico BHD274/00",
+    "slug": "secador-de-pelo-philips-drycare-2200-w-ionico-bhd274-00",
+    "permalink": "producto.html?id=431",
+    "short_description": "Secador de 2.200 W con motor de CA, función iónica, turbo y aire frío; incluye difusor.",
+    "description": "<p>Potencia profesional para secar rápido y con menos frizz gracias a la función iónica. Incluye boquilla concentradora y difusor para rulos.</p>",
+    "prices": {
+      "price": "12179900",
+      "regular_price": "15999000",
+      "sale_price": "12179900",
+      "currency_code": "ARS",
+      "currency_minor_unit": 2
+    },
+    "images": [],
+    "categories": [
+      {
+        "id": 43,
+        "name": "Cuidado personal",
+        "slug": "cuidado-personal"
+      }
+    ],
+    "brands": [
+      {
+        "id": 16,
+        "name": "Philips",
+        "slug": "philips"
+      }
+    ],
+    "attributes": [
+      {
+        "name": "Potencia",
+        "terms": [
+          {
+            "name": "2.200 W"
+          }
+        ]
+      },
+      {
+        "name": "Motor",
+        "terms": [
+          {
+            "name": "CA (profesional)"
+          }
+        ]
+      },
+      {
+        "name": "Tecnologías",
+        "terms": [
+          {
+            "name": "Iónico, turbo, aire frío"
+          }
+        ]
+      },
+      {
+        "name": "Velocidades",
+        "terms": [
+          {
+            "name": "2"
+          }
+        ]
+      },
+      {
+        "name": "Accesorios",
+        "terms": [
+          {
+            "name": "Boquilla y difusor"
+          }
+        ]
+      },
+      {
+        "name": "Peso",
+        "terms": [
+          {
+            "name": "728 g"
+          }
+        ]
+      },
+      {
+        "name": "Modelo",
+        "terms": [
+          {
+            "name": "BHD274/00"
+          }
+        ]
+      }
+    ],
+    "is_in_stock": true,
+    "low_stock_remaining": null,
+    "extensions": {
+      "marinzaldi": {
+        "sample": true,
+        "featured": false
+      }
+    }
+  },
+  {
+    "id": 432,
+    "name": "Secador de pelo Philips ThermoProtect 1600 W BHD302/10",
+    "slug": "secador-de-pelo-philips-thermoprotect-1600-w-bhd302-10",
+    "permalink": "producto.html?id=432",
+    "short_description": "Secador de 1.600 W con 3 velocidades, 3 temperaturas y aire frío.",
+    "description": "<p>Liviano y fácil de usar todos los días. La función ThermoProtect cuida el pelo del exceso de calor.</p>",
+    "prices": {
+      "price": "7799900",
+      "regular_price": "9559000",
+      "sale_price": "7799900",
+      "currency_code": "ARS",
+      "currency_minor_unit": 2
+    },
+    "images": [],
+    "categories": [
+      {
+        "id": 43,
+        "name": "Cuidado personal",
+        "slug": "cuidado-personal"
+      }
+    ],
+    "brands": [
+      {
+        "id": 16,
+        "name": "Philips",
+        "slug": "philips"
+      }
+    ],
+    "attributes": [
+      {
+        "name": "Potencia",
+        "terms": [
+          {
+            "name": "1.600 W"
+          }
+        ]
+      },
+      {
+        "name": "Velocidades",
+        "terms": [
+          {
+            "name": "3"
+          }
+        ]
+      },
+      {
+        "name": "Temperaturas",
+        "terms": [
+          {
+            "name": "3"
+          }
+        ]
+      },
+      {
+        "name": "Aire frío",
+        "terms": [
+          {
+            "name": "Sí"
+          }
+        ]
+      },
+      {
+        "name": "Largo del cable",
+        "terms": [
+          {
+            "name": "1,8 m"
+          }
+        ]
+      },
+      {
+        "name": "Peso",
+        "terms": [
+          {
+            "name": "794 g"
+          }
+        ]
+      },
+      {
+        "name": "Modelo",
+        "terms": [
+          {
+            "name": "BHD302/10"
+          }
+        ]
+      }
+    ],
+    "is_in_stock": true,
+    "low_stock_remaining": null,
+    "extensions": {
+      "marinzaldi": {
+        "sample": true,
+        "featured": false
+      }
+    }
+  },
+  {
+    "id": 611,
+    "name": "Placard Madesa Mónaco 3 puertas corredizas 170 cm blanco",
+    "slug": "placard-madesa-monaco-3-puertas-corredizas-170-cm-blanco",
+    "permalink": "producto.html?id=611",
+    "short_description": "Placard de 170 × 205 cm con 3 puertas corredizas y terminación mate.",
+    "description": "<p>Mucho guardado sin ocupar espacio extra al abrir: las puertas corredizas son ideales para dormitorios chicos. Estructura de MDP con correderas telescópicas.</p>",
+    "prices": {
+      "price": "37991900",
+      "regular_price": "69949800",
+      "sale_price": "37991900",
+      "currency_code": "ARS",
+      "currency_minor_unit": 2
+    },
+    "images": [],
+    "categories": [
+      {
+        "id": 61,
+        "name": "Muebles",
+        "slug": "muebles-hogar"
+      }
+    ],
+    "brands": [
+      {
+        "id": 17,
+        "name": "Madesa",
+        "slug": "madesa"
+      }
+    ],
+    "attributes": [
+      {
+        "name": "Medidas (an × prof × al)",
+        "terms": [
+          {
+            "name": "170 × 51 × 205 cm"
+          }
+        ]
+      },
+      {
+        "name": "Puertas",
+        "terms": [
+          {
+            "name": "3 corredizas"
+          }
+        ]
+      },
+      {
+        "name": "Material",
+        "terms": [
+          {
+            "name": "MDP"
+          }
+        ]
+      },
+      {
+        "name": "Acabado",
+        "terms": [
+          {
+            "name": "Mate"
+          }
+        ]
+      },
+      {
+        "name": "Correderas telescópicas",
+        "terms": [
+          {
+            "name": "Sí"
+          }
+        ]
+      },
+      {
+        "name": "Color",
+        "terms": [
+          {
+            "name": "Blanco"
+          }
+        ]
+      },
+      {
+        "name": "Modelo",
+        "terms": [
+          {
+            "name": "XA109309"
+          }
+        ]
+      }
+    ],
+    "is_in_stock": true,
+    "low_stock_remaining": null,
+    "extensions": {
+      "marinzaldi": {
+        "sample": true,
+        "featured": true
+      }
+    }
+  },
+  {
+    "id": 612,
+    "name": "Rack de TV flotante Koa Home 190 cm negro y madera",
+    "slug": "rack-de-tv-flotante-koa-home-190-cm-negro-y-madera",
+    "permalink": "producto.html?id=612",
+    "short_description": "Rack modular de 190 cm, para colgar o apoyar, con compartimento para parlantes.",
+    "description": "<p>Un mueble liviano visualmente que ordena el living: se puede amurar o apoyar en el piso. Tiene una puerta y espacio para equipo de audio.</p>",
+    "prices": {
+      "price": "12201700",
+      "regular_price": "14799000",
+      "sale_price": "12201700",
+      "currency_code": "ARS",
+      "currency_minor_unit": 2
+    },
+    "images": [],
+    "categories": [
+      {
+        "id": 61,
+        "name": "Muebles",
+        "slug": "muebles-hogar"
+      }
+    ],
+    "brands": [
+      {
+        "id": 18,
+        "name": "Koa Home",
+        "slug": "koa-home"
+      }
+    ],
+    "attributes": [
+      {
+        "name": "Medidas (an × prof × al)",
+        "terms": [
+          {
+            "name": "190 × 25 × 36,2 cm"
+          }
+        ]
+      },
+      {
+        "name": "Instalación",
+        "terms": [
+          {
+            "name": "Flotante o de apoyo"
+          }
+        ]
+      },
+      {
+        "name": "Material",
+        "terms": [
+          {
+            "name": "Melamina"
+          }
+        ]
+      },
+      {
+        "name": "Puertas",
+        "terms": [
+          {
+            "name": "1"
+          }
+        ]
+      },
+      {
+        "name": "Compartimento para parlantes",
+        "terms": [
+          {
+            "name": "Sí"
+          }
+        ]
+      },
+      {
+        "name": "Color",
+        "terms": [
+          {
+            "name": "Negro y paraíso"
+          }
+        ]
+      },
+      {
+        "name": "Requiere armado",
+        "terms": [
+          {
+            "name": "Sí"
+          }
+        ]
+      }
+    ],
+    "is_in_stock": false,
+    "low_stock_remaining": null,
+    "extensions": {
+      "marinzaldi": {
+        "sample": true,
+        "featured": false
+      }
+    }
+  },
+  {
+    "id": 511,
+    "name": "Moto Motomel Blitz 110 Full 0 km",
+    "slug": "moto-motomel-blitz-110-full-0-km",
+    "permalink": "producto.html?id=511",
+    "short_description": "Cub de 110 cc, 4 tiempos, frenos delantero y trasero. Modelo 2026.",
+    "description": "<p>La moto de trabajo y uso diario por excelencia: económica, fácil de manejar y con repuestos en todos lados. La versión Full suma mejor equipamiento.</p><p>Consultá por WhatsApp el precio final con patentamiento y las opciones de financiación.</p>",
+    "prices": {
+      "price": "172000000",
+      "regular_price": "172000000",
+      "sale_price": "",
+      "currency_code": "ARS",
+      "currency_minor_unit": 2
+    },
+    "images": [],
+    "categories": [
+      {
+        "id": 51,
+        "name": "Motos 0 km",
+        "slug": "motos-0km"
+      }
+    ],
+    "brands": [
+      {
+        "id": 19,
+        "name": "Motomel",
+        "slug": "motomel"
+      }
+    ],
+    "attributes": [
+      {
+        "name": "Cilindrada",
+        "terms": [
+          {
+            "name": "110 cc"
+          }
+        ]
+      },
+      {
+        "name": "Motor",
+        "terms": [
+          {
+            "name": "4 tiempos"
+          }
+        ]
+      },
+      {
+        "name": "Tipo",
+        "terms": [
+          {
+            "name": "Cub"
+          }
+        ]
+      },
+      {
+        "name": "Transmisión",
+        "terms": [
+          {
+            "name": "Manual"
+          }
+        ]
+      },
+      {
+        "name": "Frenos",
+        "terms": [
+          {
+            "name": "Delantero y trasero"
+          }
+        ]
+      },
+      {
+        "name": "Combustible",
+        "terms": [
+          {
+            "name": "Nafta"
+          }
+        ]
+      },
+      {
+        "name": "Año",
+        "terms": [
+          {
+            "name": "2026"
+          }
+        ]
+      },
+      {
+        "name": "Kilómetros",
+        "terms": [
+          {
+            "name": "0 km"
+          }
+        ]
+      },
+      {
+        "name": "Color",
+        "terms": [
+          {
+            "name": "Azul"
+          }
+        ]
+      }
+    ],
+    "is_in_stock": true,
+    "low_stock_remaining": null,
+    "extensions": {
+      "marinzaldi": {
+        "sample": true,
+        "featured": true
+      }
+    }
+  },
+  {
+    "id": 512,
+    "name": "Moto Motomel DLX Deluxe 110 con CBS 0 km",
+    "slug": "moto-motomel-dlx-deluxe-110-con-cbs-0-km",
+    "permalink": "producto.html?id=512",
+    "short_description": "Moto urbana de 110 cc con caja de 4 velocidades y frenado combinado CBS.",
+    "description": "<p>Una opción accesible para moverse por el pueblo y la ruta corta. El sistema CBS distribuye el frenado entre ambas ruedas para frenar con más control.</p>",
+    "prices": {
+      "price": "156000000",
+      "regular_price": "156000000",
+      "sale_price": "",
+      "currency_code": "ARS",
+      "currency_minor_unit": 2
+    },
+    "images": [],
+    "categories": [
+      {
+        "id": 51,
+        "name": "Motos 0 km",
+        "slug": "motos-0km"
+      }
+    ],
+    "brands": [
+      {
+        "id": 19,
+        "name": "Motomel",
+        "slug": "motomel"
+      }
+    ],
+    "attributes": [
+      {
+        "name": "Cilindrada",
+        "terms": [
+          {
+            "name": "110 cc"
+          }
+        ]
+      },
+      {
+        "name": "Tipo",
+        "terms": [
+          {
+            "name": "Urbana"
+          }
+        ]
+      },
+      {
+        "name": "Velocidades",
+        "terms": [
+          {
+            "name": "4"
+          }
+        ]
+      },
+      {
+        "name": "Transmisión",
+        "terms": [
+          {
+            "name": "Manual"
+          }
+        ]
+      },
+      {
+        "name": "Frenado",
+        "terms": [
+          {
+            "name": "CBS"
+          }
+        ]
+      },
+      {
+        "name": "Combustible",
+        "terms": [
+          {
+            "name": "Nafta"
+          }
+        ]
+      },
+      {
+        "name": "Año",
+        "terms": [
+          {
+            "name": "2026"
+          }
+        ]
+      },
+      {
+        "name": "Kilómetros",
+        "terms": [
+          {
+            "name": "0 km"
+          }
+        ]
+      },
+      {
+        "name": "Color",
+        "terms": [
+          {
+            "name": "Rojo"
+          }
+        ]
+      }
+    ],
+    "is_in_stock": true,
+    "low_stock_remaining": null,
+    "extensions": {
+      "marinzaldi": {
+        "sample": true,
+        "featured": false
+      }
+    }
+  },
+  {
+    "id": 513,
+    "name": "Moto Bajaj Boxer BM 150 0 km",
+    "slug": "moto-bajaj-boxer-bm-150-0-km",
+    "permalink": "producto.html?id=513",
+    "short_description": "Moto de calle de 150 cc, robusta y económica, ideal para trabajo y caminos rurales.",
+    "description": "<p>La Boxer es conocida por su resistencia y bajo consumo. Más cilindrada para cargar peso o hacer tramos de ruta con comodidad.</p>",
+    "prices": {
+      "price": "314900000",
+      "regular_price": "314900000",
+      "sale_price": "",
+      "currency_code": "ARS",
+      "currency_minor_unit": 2
+    },
+    "images": [],
+    "categories": [
+      {
+        "id": 51,
+        "name": "Motos 0 km",
+        "slug": "motos-0km"
+      }
+    ],
+    "brands": [
+      {
+        "id": 20,
+        "name": "Bajaj",
+        "slug": "bajaj"
+      }
+    ],
+    "attributes": [
+      {
+        "name": "Cilindrada",
+        "terms": [
+          {
+            "name": "150 cc"
+          }
+        ]
+      },
+      {
+        "name": "Motor",
+        "terms": [
+          {
+            "name": "4 tiempos"
+          }
+        ]
+      },
+      {
+        "name": "Tipo",
+        "terms": [
+          {
+            "name": "Calle"
+          }
+        ]
+      },
+      {
+        "name": "Combustible",
+        "terms": [
+          {
+            "name": "Nafta"
+          }
+        ]
+      },
+      {
+        "name": "Kilómetros",
+        "terms": [
+          {
+            "name": "0 km"
+          }
+        ]
+      },
+      {
+        "name": "Año",
+        "terms": [
+          {
+            "name": "2026"
+          }
+        ]
+      }
+    ],
+    "is_in_stock": true,
+    "low_stock_remaining": 1,
+    "extensions": {
+      "marinzaldi": {
+        "sample": true,
+        "featured": false
+      }
+    }
   }
 ]
