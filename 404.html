@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <script>/* 404 puede servirse en cualquier ruta: fija la base del sitio para que las rutas relativas funcionen. */
   (function () { var p = location.pathname.split('/'); var b = location.hostname.endsWith('github.io') && p.length > 2 ? '/' + p[1] + '/' : '/'; document.write('<base href="' + b + '">'); })();</script>
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="robots" content="noindex, nofollow">
   <title>Página no encontrada | Marinzaldi</title>
   <meta name="description" content="La página que buscás no existe.">
@@ -187,7 +187,7 @@
     <p class="notfound__text">Puede que el enlace esté mal escrito o que la página ya no exista. Buscá lo que necesitás o entrá a un departamento.</p>
     <form class="pdp-search notfound__search" action="categoria.html" role="search">
       <label class="visually-hidden" for="nf-q">Buscar productos</label>
-      <input class="input" id="nf-q" name="q" type="search" placeholder="¿Qué estás buscando?">
+      <input class="input" id="nf-q" name="q" type="search" placeholder="¿Qué estás buscando? Ej.: heladera…">
       <button class="btn btn--primary" type="submit">Buscar</button>
     </form>
     <div class="notfound__links">

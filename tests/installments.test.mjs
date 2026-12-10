@@ -9,7 +9,7 @@ const plans = [
 ];
 
 test('elige el mayor plan sin interés que aplica', () => {
-  assert.deepEqual(bestPlan(1104999, plans), { count: 12, perInstallment: 92083, label: '12 cuotas sin interés de $ 92.083' });
+  assert.deepEqual(bestPlan(1104999, plans), { count: 12, perInstallment: 92083, label: '12 cuotas sin interés de $\u00a092.083' });
 });
 test('respeta el monto mínimo', () => {
   assert.equal(bestPlan(50000, plans).count, 3);

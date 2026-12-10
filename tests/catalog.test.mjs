@@ -121,6 +121,6 @@ test('compareMatrix: filas fijas, unión de atributos, "—" y diferencias', () 
   assert.equal(cap.differs, true);
   const color = rows.find((r) => r.name === 'Color');
   assert.equal(color.differs, false);
-  assert.deepEqual(rows[0].values, ['$ 1.100.000', '$ 700.000']);
+  assert.deepEqual(rows[0].values, ['$\u00a01.100.000', '$\u00a0700.000']);
   assert.deepEqual(rows[2].values, ['Sin stock', 'Disponible']);
 });

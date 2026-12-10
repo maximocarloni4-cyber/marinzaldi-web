@@ -27,8 +27,8 @@ test('productCard: descuento, stock bajo y cuotas', () => {
   assert.ok(html.includes('−15%'));
   assert.ok(html.includes('Pocas unidades'));
   assert.ok(html.includes('12 cuotas sin interés'));
-  assert.ok(html.includes('$ 1.104.999'));
-  assert.ok(html.includes('$ 1.299.999'));
+  assert.ok(html.includes('$\u00a01.104.999'));
+  assert.ok(html.includes('$\u00a01.299.999'));
 });
 
 test('productCard escapa el nombre', () => {

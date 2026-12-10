@@ -421,3 +421,8 @@ body.has-dialog { overflow: hidden; }
 
 .drawer__total { display: flex; justify-content: space-between; align-items: baseline; font-size: var(--fs-sm); color: var(--ink-700); }
 .drawer__total strong { font-size: var(--fs-xl); color: var(--ink-900); font-variation-settings: "wdth" var(--wdth-price); }
+
+/* Paneles: el scroll no se propaga a la página; barras fijas respetan el área segura. */
+.drawer__body, .mobile-nav__body, .dialog, .filters__body { overscroll-behavior: contain; }
+.compare-bar { padding-bottom: env(safe-area-inset-bottom); }
+.wa-float { margin-bottom: env(safe-area-inset-bottom); }

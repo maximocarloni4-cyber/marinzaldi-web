@@ -9,7 +9,7 @@ test('waLink codifica el texto', () => {
 test('singleMessage', () => {
   assert.equal(
     singleMessage({ name: 'Heladera X', price: 1104999, url: 'https://x/p?id=1' }),
-    'Hola Marinzaldi! Quiero consultar por: Heladera X ($ 1.104.999).\nhttps://x/p?id=1',
+    'Hola Marinzaldi! Quiero consultar por: Heladera X ($\u00a01.104.999).\nhttps://x/p?id=1',
   );
 });
 
@@ -20,8 +20,8 @@ test('inquiryMessage con dos ítems', () => {
   ]);
   assert.equal(text,
     'Hola Marinzaldi! Quiero consultar por estos productos:\n\n' +
-    '1. Heladera X — $ 1.104.999\nhttps://x/1\n\n' +
-    '2. Lavarropas Y — $ 700.000\nhttps://x/2' +
+    '1. Heladera X — $\u00a01.104.999\nhttps://x/1\n\n' +
+    '2. Lavarropas Y — $\u00a0700.000\nhttps://x/2' +
     '\n\n¿Me confirman disponibilidad y formas de pago?');
 });
 

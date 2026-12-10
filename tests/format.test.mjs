@@ -3,9 +3,10 @@ import assert from 'node:assert/strict';
 import { priceValue, formatARS, discountPercent, escapeHtml } from '../assets/js/core/format.js';
 
 test('formatARS usa $ con espacio y puntos de miles, sin decimales', () => {
-  assert.equal(formatARS(1104999), '$ 1.104.999');
-  assert.equal(formatARS(0), '$ 0');
-  assert.equal(formatARS(999), '$ 999');
+  assert.equal(formatARS(1104999), '$\u00a01.104.999');
+  assert.equal(formatARS(0), '$\u00a00');
+  assert.equal(formatARS(999), '$\u00a0999');
+  assert.equal(formatARS(5000), '$\u00a05.000');
 });
 
 test('priceValue convierte unidades menores', () => {

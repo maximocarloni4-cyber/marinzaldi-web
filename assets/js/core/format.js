@@ -7,10 +7,12 @@ export function priceValue(prices, field = 'price') {
   return Number(raw) / 10 ** (prices.currency_minor_unit ?? 0);
 }
 
-/** "$ 1.104.999" — pesos sin decimales, puntos de miles. */
+const GROUP = new Intl.NumberFormat('es-AR', { maximumFractionDigits: 0, useGrouping: true });
+
+/** "$\u00a01.104.999" — pesos sin decimales, puntos de miles; espacio duro para que no se corte. */
 export function formatARS(value) {
   const n = Math.round(Number(value) || 0);
-  return '$ ' + String(Math.abs(n)).replace(/\B(?=(\d{3})+(?!\d))/g, '.');
+  return '$\u00a0' + GROUP.format(Math.abs(n));
 }
 
 /** Porcentaje de descuento redondeado, o null si no hay oferta. */

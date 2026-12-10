@@ -20,7 +20,7 @@ export function init(ctx) {
       text: 'Puede que ya no esté disponible o que el enlace esté incompleto. Buscalo de nuevo o mirá el catálogo.',
       actionHtml: `<form class="pdp-search" action="categoria.html" role="search">
           <label class="visually-hidden" for="nf-q">Buscar productos</label>
-          <input class="input" id="nf-q" name="q" type="search" placeholder="¿Qué estás buscando?">
+          <input class="input" id="nf-q" name="q" type="search" placeholder="¿Qué estás buscando? Ej.: heladera…">
           <button class="btn btn--primary" type="submit">Buscar</button>
         </form>
         <a class="btn btn--secondary" href="categoria.html">Ver todos los productos</a>`,
