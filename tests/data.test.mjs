@@ -62,7 +62,7 @@ test('variedad de stock y destacados', () => {
 });
 
 test('sitio: WhatsApp, marcas y sucursales', () => {
-  assert.equal(site.whatsapp, '5493411234567');
+  assert.equal(site.whatsapp, '5493417489006');
   const brandSlugs = new Set(site.brands.map((b) => b.slug));
   for (const p of products) for (const b of p.brands) assert.ok(brandSlugs.has(b.slug), `marca ${b.slug}`);
   assert.deepEqual(site.branches.map((b) => b.id), ['zavalla', 'perez']);

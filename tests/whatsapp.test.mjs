@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { waLink, singleMessage, inquiryMessage, serviceMessage } from '../assets/js/core/whatsapp.js';
 
 test('waLink codifica el texto', () => {
-  assert.equal(waLink('5493411234567', 'a b'), 'https://wa.me/5493411234567?text=a%20b');
+  assert.equal(waLink('5493417489006', 'a b'), 'https://wa.me/5493417489006?text=a%20b');
 });
 
 test('singleMessage', () => {
