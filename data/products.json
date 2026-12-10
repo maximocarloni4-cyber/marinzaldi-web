@@ -1,0 +1,31 @@
+[
+  {
+    "id": 101,
+    "name": "Heladera con freezer cíclica Drean 215 L inox RZD215PVARX0",
+    "slug": "heladera-con-freezer-ciclica-drean-215-l-inox-rzd215pvarx0",
+    "permalink": "producto.html?id=101",
+    "short_description": "Heladera de 215 litros con freezer superior de 72 L, estantes de vidrio templado y luz LED.",
+    "description": "<p>Una heladera compacta y rendidora para el uso diario: 143 litros de refrigerador y 72 litros de freezer en apenas 55 cm de ancho, ideal para cocinas donde cada centímetro cuenta.</p><p>Los estantes de vidrio templado soportan más peso y se limpian fácil, el cajón para frutas y verduras mantiene la frescura por más tiempo y la iluminación LED consume menos energía. Las puertas son reversibles, así que se adapta a cualquier ubicación.</p><ul><li>Sistema cíclico con descongelamiento manual del freezer.</li><li>Gas refrigerante R600a, más eficiente y amigable con el ambiente.</li><li>Eficiencia energética clase B.</li><li>Garantía oficial de 12 meses.</li></ul>",
+    "prices": { "price": "62369900", "regular_price": "70161890", "sale_price": "62369900", "currency_code": "ARS", "currency_minor_unit": 2 },
+    "images": [],
+    "categories": [{ "id": 11, "name": "Heladeras y freezers", "slug": "heladeras-y-freezers" }],
+    "brands": [{ "id": 1, "name": "Drean", "slug": "drean" }],
+    "attributes": [
+      { "name": "Capacidad total", "terms": [{ "name": "215 L" }] },
+      { "name": "Capacidad del refrigerador", "terms": [{ "name": "143 L" }] },
+      { "name": "Capacidad del freezer", "terms": [{ "name": "72 L" }] },
+      { "name": "Sistema de frío", "terms": [{ "name": "Cíclico" }] },
+      { "name": "Tipo de deshielo", "terms": [{ "name": "Manual" }] },
+      { "name": "Tecnología inverter", "terms": [{ "name": "No" }] },
+      { "name": "Eficiencia energética", "terms": [{ "name": "B" }] },
+      { "name": "Dimensiones (an × prof × al)", "terms": [{ "name": "54,9 × 56,8 × 141,2 cm" }] },
+      { "name": "Color", "terms": [{ "name": "Inox" }] },
+      { "name": "Voltaje", "terms": [{ "name": "220 V" }] },
+      { "name": "Modelo", "terms": [{ "name": "RZD215PVARX0" }] },
+      { "name": "Garantía", "terms": [{ "name": "12 meses" }] }
+    ],
+    "is_in_stock": true,
+    "low_stock_remaining": null,
+    "extensions": { "marinzaldi": { "sample": true, "featured": true } }
+  }
+]
