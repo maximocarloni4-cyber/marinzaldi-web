@@ -381,7 +381,13 @@
       "currency_code": "ARS",
       "currency_minor_unit": 2
     },
-    "images": [],
+    "images": [
+      {
+        "id": 1211,
+        "src": "assets/img/products/121.webp",
+        "alt": "Lavarropas Drean Next 6 kg inverter carga frontal LFDR0608LB0"
+      }
+    ],
     "categories": [
       {
         "id": 12,
