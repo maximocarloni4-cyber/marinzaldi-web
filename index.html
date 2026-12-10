@@ -179,6 +179,72 @@
 </div>
 <!-- /@partial:header -->
 <main id="main" class="page page--home">
+  <section class="hero container" aria-roledescription="carrusel" aria-label="Novedades" data-hero>
+    <div class="hero__viewport">
+      <div class="hero__track" data-hero-track aria-live="off"></div>
+    </div>
+    <div class="hero__controls">
+      <button type="button" class="hero__arrow" data-hero-prev aria-label="Anterior"><svg class="icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m15 6-6 6 6 6"/></svg></button>
+      <div class="hero__dots" data-hero-dots></div>
+      <button type="button" class="hero__arrow" data-hero-next aria-label="Siguiente"><svg class="icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>
+      <button type="button" class="hero__pause" data-hero-pause aria-label="Pausar el carrusel" aria-pressed="false"></button>
+    </div>
+  </section>
+
+  <section class="section section--tight container" aria-labelledby="cats-title">
+    <div class="section-head"><h2 class="section-title" id="cats-title">Comprá por categoría</h2></div>
+    <ul class="cat-tiles" role="list" data-cat-tiles></ul>
+  </section>
+
+  <section class="section container" aria-labelledby="outlet-title">
+    <div class="section-head">
+      <h2 class="section-title" id="outlet-title">Outlet</h2>
+      <a class="section-link" href="categoria.html?oferta=1">Ver todo el outlet</a>
+    </div>
+    <div class="rail" data-rail="outlet"></div>
+  </section>
+
+  <section class="motos" aria-labelledby="motos-title">
+    <div class="container motos__inner">
+      <div class="motos__head">
+        <h2 class="motos__title" id="motos-title">Motos 0 km</h2>
+        <p class="motos__text">Modelos de 110 a 150 cc para el trabajo y el día a día. Te asesoramos en el local y por WhatsApp.</p>
+        <a class="btn btn--accent btn--lg" href="categoria.html?cat=motos">Ver todas las motos</a>
+      </div>
+      <div class="motos__rail rail" data-rail="motos"></div>
+    </div>
+  </section>
+
+  <section class="section container" aria-labelledby="featured-title">
+    <div class="section-head">
+      <h2 class="section-title" id="featured-title">Destacados</h2>
+      <a class="section-link" href="categoria.html">Ver todos los productos</a>
+    </div>
+    <div class="product-grid" data-grid="featured"></div>
+  </section>
+
+  <section class="why" aria-labelledby="why-title">
+    <div class="container">
+      <h2 class="visually-hidden" id="why-title">Por qué comprar en Marinzaldi</h2>
+      <ul class="why__list" role="list" data-highlights></ul>
+    </div>
+  </section>
+
+  <section class="section container" aria-labelledby="brands-title">
+    <div class="section-head">
+      <h2 class="section-title" id="brands-title">Marcas</h2>
+      <a class="section-link" href="marcas.html">Ver todas las marcas</a>
+    </div>
+    <ul class="brand-strip" role="list" data-brand-strip></ul>
+  </section>
+
+  <section class="section container" aria-labelledby="branches-title">
+    <div class="section-head">
+      <h2 class="section-title" id="branches-title">Nuestras sucursales</h2>
+      <a class="section-link" href="sucursales.html">Ver horarios y mapas</a>
+    </div>
+    <div class="branch-cards" data-branches></div>
+  </section>
 </main>
 <!-- @partial:footer -->
 <footer class="site-footer">
