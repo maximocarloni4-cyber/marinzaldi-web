@@ -108,3 +108,19 @@ test('findRelated excluye el propio, prioriza misma categoría y respeta n', () 
   assert.ok([1, 5].includes(rel[2].id));
   assert.equal(findRelated(all[0], all, 1, cats).length, 1);
 });
+
+import { compareMatrix } from '../assets/js/core/catalog.js';
+
+test('compareMatrix: filas fijas, unión de atributos, "—" y diferencias', () => {
+  const a = { ...products[1], attributes: [{ name: 'Capacidad', terms: [{ name: '382 L' }] }, { name: 'Color', terms: [{ name: 'Inox' }] }] };
+  const b = { ...products[0], attributes: [{ name: 'Color', terms: [{ name: 'Inox' }] }, { name: 'Carga', terms: [{ name: '8 kg' }] }] };
+  const { rows } = compareMatrix([a, b], [{ count: 3, interestFree: true, cards: [] }]);
+  assert.deepEqual(rows.map((r) => r.name), ['Precio', 'Cuotas', 'Stock', 'Marca', 'Capacidad', 'Color', 'Carga']);
+  const cap = rows.find((r) => r.name === 'Capacidad');
+  assert.deepEqual(cap.values, ['382 L', '—']);
+  assert.equal(cap.differs, true);
+  const color = rows.find((r) => r.name === 'Color');
+  assert.equal(color.differs, false);
+  assert.deepEqual(rows[0].values, ['$ 1.100.000', '$ 700.000']);
+  assert.deepEqual(rows[2].values, ['Sin stock', 'Disponible']);
+});

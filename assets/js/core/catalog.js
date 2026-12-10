@@ -1,5 +1,7 @@
 // Búsqueda, filtros, orden y facetas del catálogo. Sin DOM.
-import { priceValue } from './format.js';
+import { priceValue, formatARS } from './format.js';
+import { stockStatus } from './stock.js';
+import { bestPlan } from './installments.js';
 
 export function normalize(str) {
   return String(str ?? '')
@@ -120,4 +122,24 @@ export function findRelated(product, products, n = 4, categories = []) {
   const same = byStock(others.filter((p) => p.categories?.some((c) => c.id === catId)));
   const dept = byStock(others.filter((p) => !same.includes(p) && p.categories?.some((c) => deptIds.includes(c.id))));
   return [...same, ...dept].slice(0, n);
+}
+
+/** Tabla de comparación: filas fijas + unión de atributos; "—" si falta; differs si no son todos iguales. */
+export function compareMatrix(products, plans = []) {
+  const row = (name, values) => ({ name, values, differs: new Set(values).size > 1 });
+  const rows = [
+    row('Precio', products.map((p) => formatARS(priceValue(p.prices)))),
+    row('Cuotas', products.map((p) => bestPlan(priceValue(p.prices), plans)?.label ?? '—')),
+    row('Stock', products.map((p) => stockStatus(p).label)),
+    row('Marca', products.map((p) => p.brands?.[0]?.name ?? '—')),
+  ];
+  const names = [];
+  products.forEach((p) => p.attributes?.forEach((a) => { if (!names.includes(a.name)) names.push(a.name); }));
+  for (const name of names) {
+    rows.push(row(name, products.map((p) => {
+      const attr = p.attributes?.find((a) => a.name === name);
+      return attr ? attr.terms.map((t) => t.name).join(', ') : '—';
+    })));
+  }
+  return { rows };
 }
