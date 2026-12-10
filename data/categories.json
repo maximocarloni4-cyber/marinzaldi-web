@@ -1,0 +1,135 @@
+[
+  {
+    "id": 1,
+    "name": "Electrodomésticos",
+    "slug": "electrodomesticos",
+    "parent": 0,
+    "icon": "heladeras-y-freezers"
+  },
+  {
+    "id": 11,
+    "name": "Heladeras y freezers",
+    "slug": "heladeras-y-freezers",
+    "parent": 1,
+    "icon": "heladeras-y-freezers"
+  },
+  {
+    "id": 12,
+    "name": "Lavarropas y secarropas",
+    "slug": "lavarropas-y-secarropas",
+    "parent": 1,
+    "icon": "lavarropas-y-secarropas"
+  },
+  {
+    "id": 13,
+    "name": "Cocinas y hornos",
+    "slug": "cocinas-y-hornos",
+    "parent": 1,
+    "icon": "cocinas-y-hornos"
+  },
+  {
+    "id": 2,
+    "name": "Climatización",
+    "slug": "climatizacion",
+    "parent": 0,
+    "icon": "aires-acondicionados"
+  },
+  {
+    "id": 21,
+    "name": "Aires acondicionados",
+    "slug": "aires-acondicionados",
+    "parent": 2,
+    "icon": "aires-acondicionados"
+  },
+  {
+    "id": 22,
+    "name": "Calefacción",
+    "slug": "calefaccion",
+    "parent": 2,
+    "icon": "calefaccion"
+  },
+  {
+    "id": 3,
+    "name": "Tecnología",
+    "slug": "tecnologia",
+    "parent": 0,
+    "icon": "smart-tv"
+  },
+  {
+    "id": 31,
+    "name": "Smart TV",
+    "slug": "smart-tv",
+    "parent": 3,
+    "icon": "smart-tv"
+  },
+  {
+    "id": 32,
+    "name": "Audio",
+    "slug": "audio",
+    "parent": 3,
+    "icon": "audio"
+  },
+  {
+    "id": 33,
+    "name": "Celulares",
+    "slug": "celulares",
+    "parent": 3,
+    "icon": "celulares"
+  },
+  {
+    "id": 4,
+    "name": "Hogar y bazar",
+    "slug": "hogar-y-bazar",
+    "parent": 0,
+    "icon": "termos-y-mates"
+  },
+  {
+    "id": 41,
+    "name": "Termos y mates",
+    "slug": "termos-y-mates",
+    "parent": 4,
+    "icon": "termos-y-mates"
+  },
+  {
+    "id": 42,
+    "name": "Pequeños electrodomésticos",
+    "slug": "pequenos-electrodomesticos",
+    "parent": 4,
+    "icon": "pequenos-electrodomesticos"
+  },
+  {
+    "id": 43,
+    "name": "Cuidado personal",
+    "slug": "cuidado-personal",
+    "parent": 4,
+    "icon": "cuidado-personal"
+  },
+  {
+    "id": 6,
+    "name": "Muebles",
+    "slug": "muebles",
+    "parent": 0,
+    "icon": "muebles-hogar"
+  },
+  {
+    "id": 61,
+    "name": "Muebles",
+    "slug": "muebles-hogar",
+    "parent": 6,
+    "icon": "muebles-hogar"
+  },
+  {
+    "id": 5,
+    "name": "Motos",
+    "slug": "motos",
+    "parent": 0,
+    "icon": "motos-0km"
+  },
+  {
+    "id": 51,
+    "name": "Motos 0 km",
+    "slug": "motos-0km",
+    "parent": 5,
+    "icon": "motos-0km"
+  }
+]

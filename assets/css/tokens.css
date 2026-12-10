@@ -1,16 +1,19 @@
 /* Marinzaldi — design tokens.
-   PALETA PROVISORIA: reemplazar --brand-* y --accent-* con los colores del logo
-   (en WordPress: Personalizar → Colores del tema). */
+   Colores tomados del logo de @marinzaldihogar: azul petróleo ("Hogar · Muebles · Motos"),
+   naranja (wordmark e historias destacadas) y amarillo (wordmark).
+   En WordPress: Personalizar → Colores del tema. */
 :root {
   /* Marca */
-  --brand-50:  #EEF4FB;
-  --brand-100: #D7E5F5;
-  --brand-500: #0B4F9C;
-  --brand-600: #093F7D;
-  --brand-700: #072F5D;
-  --brand-900: #041B37;
-  --accent-500: #F2A900;
-  --accent-100: #FDF1D2;
+  --brand-50:  #EAF3F6;
+  --brand-100: #CFE3EA;
+  --brand-500: #2A7590;
+  --brand-600: #1F5E75;
+  --brand-700: #17495B;
+  --brand-900: #0C2A35;
+  --accent-500: #F08A1C;
+  --accent-600: #D9720A;
+  --accent-100: #FDEBD6;
+  --sun-400:    #F5C400;
 
   /* Tinta y superficies */
   --ink-900: #0F1B2D;
@@ -28,7 +31,7 @@
   --warning-600: #B4540A;
   --warning-50:  #FDF0E3;
   --muted-500:   #7A8699;
-  --danger-600:  #D0271D;
+  --danger-600:  #C63A22;
   --whatsapp:    #0F7F3F; /* AA con texto blanco */
   --whatsapp-700:#0B6632;
 

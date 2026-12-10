@@ -1,0 +1,81 @@
+{
+  "name": "Marinzaldi",
+  "fullName": "Marinzaldi Hogar, Motos y Muebles",
+  "tagline": "La esquina del confort total",
+  "instagram": "https://www.instagram.com/marinzaldihogar/",
+  "whatsapp": "5493411234567",
+  "whatsappDisplay": "341 123-4567",
+  "demoNotice": "Sitio de demostración. Productos, precios y WhatsApp de ejemplo.",
+  "branches": [
+    {
+      "id": "zavalla",
+      "name": "Sucursal Zavalla",
+      "address": "San Martín y Bv. Villarino",
+      "city": "Zavalla, Santa Fe",
+      "phone": "341 123-4567",
+      "hours": [{ "days": "Lunes a sábado", "hours": "8:30 a 12:30 y 16:30 a 20:00" }],
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=San+Mart%C3%ADn+y+Bv.+Villarino%2C+Zavalla%2C+Santa+Fe",
+      "mapsEmbed": "https://www.google.com/maps?q=San+Mart%C3%ADn+y+Villarino%2C+Zavalla%2C+Santa+Fe&output=embed",
+      "sample": false
+    },
+    {
+      "id": "perez",
+      "name": "Sucursal Pérez",
+      "address": "San Martín 1797",
+      "city": "Pérez, Santa Fe (2121)",
+      "phone": "341 123-4567",
+      "hours": [{ "days": "Lunes a sábado", "hours": "8:30 a 12:30 y 16:30 a 20:00" }],
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=San+Mart%C3%ADn+1797%2C+P%C3%A9rez%2C+Santa+Fe",
+      "mapsEmbed": "https://www.google.com/maps?q=San+Mart%C3%ADn+1797%2C+P%C3%A9rez%2C+Santa+Fe&output=embed",
+      "sample": false
+    }
+  ],
+  "plans": [
+    { "count": 3, "interestFree": true, "cards": ["Visa", "Mastercard", "Cabal", "Naranja X"] },
+    { "count": 6, "interestFree": true, "minAmount": 50000, "cards": ["Visa", "Mastercard", "Naranja X"] },
+    { "count": 12, "interestFree": true, "minAmount": 100000, "cards": ["Visa", "Mastercard"] },
+    { "count": 18, "interestFree": false, "cards": ["Visa", "Mastercard"] }
+  ],
+  "cards": ["Visa", "Mastercard", "American Express", "Cabal", "Naranja X", "Débito", "Efectivo", "Transferencia"],
+  "ownFinancing": {
+    "title": "Crédito Marinzaldi",
+    "text": "Financiación propia con tu DNI y un recibo de sueldo. Aprobación en el momento, en cualquiera de las dos sucursales.",
+    "sample": true
+  },
+  "banners": [
+    {
+      "id": "motos",
+      "eyebrow": "Motos 0 km",
+      "title": "Motos 0 km para moverte todos los días",
+      "text": "De 110 a 150 cc. Consultá el precio final y la financiación por WhatsApp.",
+      "cta": { "label": "Ver motos", "href": "categoria.html?cat=motos" },
+      "category": "motos-0km",
+      "theme": "dark"
+    },
+    {
+      "id": "frio",
+      "eyebrow": "Climatización",
+      "title": "Aires inverter para este verano",
+      "text": "Instalación coordinada desde el local. Hasta 12 cuotas sin interés.",
+      "cta": { "label": "Ver aires", "href": "categoria.html?cat=aires-acondicionados" },
+      "category": "aires-acondicionados",
+      "theme": "brand"
+    },
+    {
+      "id": "outlet",
+      "eyebrow": "Outlet",
+      "title": "Precios de outlet en heladeras y lavarropas",
+      "text": "Unidades limitadas. Retirá hoy en Zavalla o Pérez.",
+      "cta": { "label": "Ver outlet", "href": "categoria.html?orden=price-asc&oferta=1" },
+      "category": "heladeras-y-freezers",
+      "theme": "accent"
+    }
+  ],
+  "highlights": [
+    { "icon": "store", "title": "Retirá en el día", "text": "Comprás y te lo llevás desde Zavalla o Pérez, sin esperar envíos." },
+    { "icon": "shield", "title": "Garantía oficial", "text": "Todos los productos son nuevos y tienen garantía del fabricante." },
+    { "icon": "tool", "title": "Servicio técnico", "text": "Te ayudamos con la garantía y las reparaciones desde el local." },
+    { "icon": "card", "title": "Cuotas y crédito propio", "text": "Tarjetas en cuotas sin interés y financiación Marinzaldi." }
+  ],
+  "brands": []
+}
