@@ -67,3 +67,27 @@ test('facets cuenta marcas y rango de precio', () => {
   assert.deepEqual(f.brands, [{ slug: 'samsung', name: 'Samsung', count: 2 }, { slug: 'drean', name: 'Drean', count: 1 }]);
   assert.deepEqual(f.price, { min: 700000, max: 1100000 });
 });
+
+import { parseCatalogQuery, catalogQueryString } from '../assets/js/core/catalog.js';
+
+test('filterProducts onSaleOnly deja solo ofertas', () => {
+  const sale = { ...products[0], id: 9, prices: { ...products[0].prices, sale_price: '100', price: '100' } };
+  assert.deepEqual(filterProducts([...products, sale], { onSaleOnly: true }).map((p) => p.id), [9]);
+});
+
+test('parseCatalogQuery lee todos los parámetros', () => {
+  const s = parseCatalogQuery(new URLSearchParams('cat=smart-tv&q=55&marca=samsung,lg&min=100&max=900&stock=1&oferta=1&orden=price-asc'));
+  assert.deepEqual(s, { cat: 'smart-tv', q: '55', brands: ['samsung', 'lg'], min: 100, max: 900, inStockOnly: true, onSaleOnly: true, sort: 'price-asc' });
+});
+
+test('parseCatalogQuery con valores inválidos usa defaults', () => {
+  const s = parseCatalogQuery(new URLSearchParams('min=abc&orden=raro&marca='));
+  assert.deepEqual(s, { cat: '', q: '', brands: [], min: null, max: null, inStockOnly: false, onSaleOnly: false, sort: 'relevance' });
+});
+
+test('catalogQueryString omite defaults y es simétrica', () => {
+  assert.equal(catalogQueryString({ cat: '', q: '', brands: [], min: null, max: null, inStockOnly: false, onSaleOnly: false, sort: 'relevance' }), '');
+  const qs = catalogQueryString({ cat: 'tv', q: 'smart 55', brands: ['lg'], min: 10, max: null, inStockOnly: true, onSaleOnly: false, sort: 'name' });
+  assert.equal(qs, '?cat=tv&q=smart+55&marca=lg&min=10&stock=1&orden=name');
+  assert.deepEqual(parseCatalogQuery(new URLSearchParams(qs)).brands, ['lg']);
+});
