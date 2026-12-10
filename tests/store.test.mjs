@@ -67,3 +67,26 @@ test('remove y clear', () => {
 test('resolveItems mantiene orden y descarta inexistentes', () => {
   assert.deepEqual(resolveItems([3, 99, 1], [{ id: 1 }, { id: 3 }]).map((p) => p.id), [3, 1]);
 });
+
+test('dos pestañas con la misma lista no se pisan', () => {
+  const storage = fakeStorage();
+  const a = createListStore('k', { storage });
+  const b = createListStore('k', { storage });
+  a.add(1);
+  b.add(2);
+  assert.deepEqual(JSON.parse(storage.data.k), [1, 2]);
+  b.remove(1);
+  a.add(3);
+  assert.deepEqual(JSON.parse(storage.data.k), [2, 3]);
+});
+
+test('sync relee el almacenamiento y avisa a los suscriptores', () => {
+  const storage = fakeStorage();
+  const a = createListStore('k', { storage });
+  let seen = null;
+  a.subscribe((ids) => { seen = ids; });
+  storage.setItem('k', '[7]');
+  a.sync();
+  assert.deepEqual(a.get(), [7]);
+  assert.deepEqual(seen, [7]);
+});

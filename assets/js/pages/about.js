@@ -2,5 +2,5 @@
 import { countUp } from '../ui/animations.js';
 
 export function init() {
-  document.querySelectorAll('[data-count]').forEach((el) => countUp(el, Number(el.dataset.count), { suffix: el.dataset.suffix ?? '' }));
+  document.querySelectorAll('[data-countup]').forEach((el) => countUp(el, Number(el.dataset.countup), { suffix: el.dataset.suffix ?? '' }));
 }

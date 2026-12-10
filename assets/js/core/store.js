@@ -26,15 +26,19 @@ export function createListStore(key, { max = Infinity, storage } = {}) {
   let ids = readIds(store, key);
   const listeners = new Set();
 
+  // Relee antes de modificar: otra pestaña pudo cambiar la lista.
+  const refresh = () => { if (store) ids = readIds(store, key); };
+  const notify = () => { for (const fn of listeners) fn([...ids]); };
   const commit = () => {
     try { store?.setItem(key, JSON.stringify(ids)); } catch { /* memoria */ }
-    for (const fn of listeners) fn([...ids]);
+    notify();
   };
 
   const api = {
     get: () => [...ids],
     has: (id) => ids.includes(id),
     add(id) {
+      refresh();
       if (ids.includes(id)) return 'exists';
       if (ids.length >= max) return 'full';
       ids = [...ids, id];
@@ -42,15 +46,19 @@ export function createListStore(key, { max = Infinity, storage } = {}) {
       return 'added';
     },
     remove(id) {
+      refresh();
       if (!ids.includes(id)) return;
       ids = ids.filter((x) => x !== id);
       commit();
     },
     toggle(id) {
+      refresh();
       if (ids.includes(id)) { api.remove(id); return 'removed'; }
       return api.add(id);
     },
     clear() { ids = []; commit(); },
+    /** Relee el almacenamiento (evento storage de otra pestaña) y avisa. */
+    sync() { refresh(); notify(); },
     subscribe(fn) { listeners.add(fn); return () => listeners.delete(fn); },
   };
   return api;

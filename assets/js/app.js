@@ -26,6 +26,12 @@ const stores = {
   compare: createListStore('mz:compare', { max: 3 }),
 };
 
+// Otra pestaña cambió una lista: releer y refrescar contadores y botones.
+window.addEventListener('storage', (ev) => {
+  const store = { 'mz:inquiry': stores.inquiry, 'mz:favorites': stores.favorites, 'mz:compare': stores.compare }[ev.key];
+  store?.sync();
+});
+
 const STORE_OF = { 'inquiry-add': 'inquiry', 'favorite-toggle': 'favorites', 'compare-toggle': 'compare' };
 
 export function syncButtons(root = document) {

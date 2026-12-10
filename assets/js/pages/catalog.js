@@ -80,7 +80,7 @@ function render() {
     crumbs.push(`<li><span aria-current="page">${e(cat.name)}</span></li>`);
   } else crumbs.push(`<li><span aria-current="page">${e(title)}</span></li>`);
   $('[data-crumbs]').innerHTML = crumbs.join('');
-  $('[data-count]').textContent = `${results.length} ${results.length === 1 ? 'producto' : 'productos'}`;
+  $('[data-results-count]').textContent = `${results.length} ${results.length === 1 ? 'producto' : 'productos'}`;
   $('[data-sort]').value = state.sort;
   $('[data-results-button]').textContent = `Ver ${results.length} ${results.length === 1 ? 'producto' : 'productos'}`;
 
@@ -130,7 +130,13 @@ function renderFilters(base, cat) {
   const priceMin = Math.floor(f.price.min);
   const priceMax = Math.ceil(f.price.max);
 
-  $('[data-filters-body]').innerHTML = `
+  // Se re-renderiza el panel: guardar foco, grupos cerrados y precio tipeado para restaurarlos.
+  const body = $('[data-filters-body]');
+  const active = body.contains(document.activeElement) ? document.activeElement : null;
+  const focusKey = active ? { name: active.name, value: active.value, tag: active.tagName, text: active.textContent.trim() } : null;
+  const closed = [...body.querySelectorAll('details:not([open]) > summary')].map((x) => x.textContent.trim());
+  const typed = Object.fromEntries([...body.querySelectorAll('[data-price-form] input')].map((i) => [i.name, i.value]));
+  body.innerHTML = `
     <details class="filter-group" open>
       <summary>Categorías</summary>
       <ul class="filter-links" role="list">
@@ -164,6 +170,19 @@ function renderFilters(base, cat) {
       </ul>
     </details>`;
 
+  body.querySelectorAll('details > summary').forEach((sum) => { if (closed.includes(sum.textContent.trim())) sum.parentElement.open = false; });
+  if (focusKey?.tag === 'INPUT' && focusKey.name !== 'min' && focusKey.name !== 'max') {
+    [...body.querySelectorAll(`input[name="${focusKey.name}"]`)].find((i) => i.value === focusKey.value)?.focus();
+  } else if (focusKey) {
+    [...body.querySelectorAll(focusKey.tag)].find((x) => x.textContent.trim() === focusKey.text)?.focus();
+  }
+  if (!active || !('min' in typed) || state.min !== null || state.max !== null) return finishBadge();
+  const form = body.querySelector('[data-price-form]');
+  if (form) { form.min.value = typed.min ?? ''; form.max.value = typed.max ?? ''; }
+  finishBadge();
+}
+
+function finishBadge() {
   const n = state.brands.length + (state.min !== null || state.max !== null ? 1 : 0) + (state.inStockOnly ? 1 : 0) + (state.onSaleOnly ? 1 : 0);
   const badge = $('[data-active-count]');
   badge.hidden = n === 0;
