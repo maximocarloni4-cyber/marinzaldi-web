@@ -1,0 +1,69 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { normalize, searchProducts, descendantCategoryIds, filterProducts, sortProducts, facets } from '../assets/js/core/catalog.js';
+
+const cats = [
+  { id: 1, slug: 'electrodomesticos', name: 'Electrodomésticos', parent: 0 },
+  { id: 11, slug: 'heladeras-y-freezers', name: 'Heladeras y freezers', parent: 1 },
+  { id: 12, slug: 'lavarropas-y-secarropas', name: 'Lavarropas y secarropas', parent: 1 },
+  { id: 2, slug: 'tecnologia', name: 'Tecnología', parent: 0 },
+  { id: 21, slug: 'smart-tv', name: 'Smart TV', parent: 2 },
+];
+const P = (id, name, brand, catId, price, inStock = true) => ({
+  id, name, short_description: '',
+  brands: [{ name: brand, slug: normalize(brand) }],
+  categories: [cats.find((c) => c.id === catId)],
+  prices: { price: String(price * 100), regular_price: String(price * 100), sale_price: '', currency_minor_unit: 2 },
+  is_in_stock: inStock, low_stock_remaining: null,
+});
+const products = [
+  P(1, 'Lavarropas Automático Drean Next 8 kg', 'Drean', 12, 700000),
+  P(2, 'Heladera No Frost Samsung 382 L', 'Samsung', 11, 1100000, false),
+  P(3, 'Smart TV Samsung 55" 4K', 'Samsung', 21, 900000),
+];
+
+test('normalize quita tildes y mayúsculas', () => {
+  assert.equal(normalize('  AUTOMÁTICO   Drean '), 'automatico drean');
+});
+
+test('searchProducts es insensible a tildes/mayúsculas y exige todos los tokens', () => {
+  assert.deepEqual(searchProducts(products, 'AUTOMATICO drean').map((p) => p.id), [1]);
+  assert.deepEqual(searchProducts(products, 'lavarropas').map((p) => p.id), [1]);
+  assert.deepEqual(searchProducts(products, 'heladera drean'), []);
+  assert.equal(searchProducts(products, '').length, 3);
+});
+
+test('searchProducts busca también en marca y categoría', () => {
+  assert.deepEqual(searchProducts(products, 'samsung tv').map((p) => p.id), [3]);
+});
+
+test('descendantCategoryIds incluye el propio y sus hijas', () => {
+  assert.deepEqual(descendantCategoryIds(cats, 'electrodomesticos').sort(), [1, 11, 12]);
+  assert.deepEqual(descendantCategoryIds(cats, 'smart-tv'), [21]);
+  assert.deepEqual(descendantCategoryIds(cats, 'no-existe'), []);
+});
+
+test('filterProducts por categorías, marca, precio y stock', () => {
+  assert.deepEqual(filterProducts(products, { categoryIds: [1, 11, 12] }).map((p) => p.id), [1, 2]);
+  assert.deepEqual(filterProducts(products, { brands: ['samsung'] }).map((p) => p.id), [2, 3]);
+  assert.deepEqual(filterProducts(products, { min: 700000, max: 900000 }).map((p) => p.id), [1, 3]);
+  assert.deepEqual(filterProducts(products, { inStockOnly: true }).map((p) => p.id), [1, 3]);
+});
+
+test('sortProducts no muta y ordena', () => {
+  const copy = [...products];
+  assert.deepEqual(sortProducts(products, 'price-asc').map((p) => p.id), [1, 3, 2]);
+  assert.deepEqual(sortProducts(products, 'price-desc').map((p) => p.id), [2, 3, 1]);
+  assert.deepEqual(sortProducts(products, 'name').map((p) => p.id), [2, 1, 3]);
+  assert.deepEqual(products, copy);
+});
+
+test('sortProducts relevance deja sin stock al final', () => {
+  assert.deepEqual(sortProducts(products, 'relevance').map((p) => p.id), [1, 3, 2]);
+});
+
+test('facets cuenta marcas y rango de precio', () => {
+  const f = facets(products);
+  assert.deepEqual(f.brands, [{ slug: 'samsung', name: 'Samsung', count: 2 }, { slug: 'drean', name: 'Drean', count: 1 }]);
+  assert.deepEqual(f.price, { min: 700000, max: 1100000 });
+});
