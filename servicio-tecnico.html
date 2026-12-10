@@ -179,6 +179,72 @@
 </div>
 <!-- /@partial:header -->
 <main id="main" class="page page--service">
+  <section class="page-hero">
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="Ubicación"><ol><li><a href="index.html">Inicio</a></li><li><span aria-current="page">Servicio técnico</span></li></ol></nav>
+      <h1 class="page-hero__title">Servicio técnico</h1>
+      <p class="page-hero__lead">Gestionamos la garantía oficial de lo que compraste y coordinamos la reparación con el service autorizado de cada marca.</p>
+    </div>
+  </section>
+  <div class="container section">
+    <div class="section-head"><h2 class="section-title">Qué atendemos</h2></div>
+    <ul class="service-areas" role="list">
+      <li><strong>Línea blanca</strong><span>Heladeras, freezers, lavarropas, secarropas, cocinas y hornos.</span></li>
+      <li><strong>Climatización</strong><span>Aires acondicionados y calefacción. Coordinamos la instalación.</span></li>
+      <li><strong>Tecnología</strong><span>Smart TV, audio y celulares dentro de la garantía del fabricante.</span></li>
+      <li><strong>Motos</strong><span>Primer service, garantía y asesoramiento sobre repuestos.</span></li>
+    </ul>
+  </div>
+  <div class="service-band">
+    <div class="container service-layout">
+      <div class="service-steps">
+        <h2 class="section-title">Cómo funciona</h2>
+        <ol class="steps" role="list">
+          <li><strong>Contanos qué pasa</strong><span>Completá el formulario y nos llega por WhatsApp con todos los datos.</span></li>
+          <li><strong>Revisamos el caso</strong><span>Te pedimos la factura o el número de serie si hace falta.</span></li>
+          <li><strong>Coordinamos el service</strong><span>Lo gestionamos con el servicio oficial de la marca.</span></li>
+          <li><strong>Te avisamos</strong><span>Cuando está listo, lo retirás en la sucursal que elegiste.</span></li>
+        </ol>
+      </div>
+      <form class="service-form" data-service-form novalidate aria-labelledby="service-form-title">
+        <h2 class="service-form__title" id="service-form-title">Pedí servicio técnico</h2>
+        <p class="muted">Todos los campos marcados con * son obligatorios.</p>
+        <div class="field">
+          <label for="sf-nombre">Nombre y apellido *</label>
+          <input class="input" id="sf-nombre" name="nombre" autocomplete="name" required aria-describedby="sf-nombre-err">
+          <p class="field-error" id="sf-nombre-err"></p>
+        </div>
+        <div class="service-form__row">
+          <div class="field">
+            <label for="sf-producto">Producto *</label>
+            <input class="input" id="sf-producto" name="producto" list="sf-productos" placeholder="Ej.: lavarropas" required aria-describedby="sf-producto-err">
+            <datalist id="sf-productos"><option value="Heladera"><option value="Lavarropas"><option value="Cocina"><option value="Aire acondicionado"><option value="Smart TV"><option value="Celular"><option value="Moto"></datalist>
+            <p class="field-error" id="sf-producto-err"></p>
+          </div>
+          <div class="field">
+            <label for="sf-marca">Marca</label>
+            <input class="input" id="sf-marca" name="marca" placeholder="Ej.: Drean">
+          </div>
+        </div>
+        <div class="field">
+          <label for="sf-sucursal">Sucursal *</label>
+          <select class="select" id="sf-sucursal" name="sucursal" required aria-describedby="sf-sucursal-err">
+            <option value="">Elegí una sucursal</option>
+            <option>Zavalla</option>
+            <option>Pérez</option>
+          </select>
+          <p class="field-error" id="sf-sucursal-err"></p>
+        </div>
+        <div class="field">
+          <label for="sf-problema">¿Qué le pasa? *</label>
+          <textarea class="textarea" id="sf-problema" name="problema" rows="4" minlength="10" required placeholder="Ej.: no centrifuga y hace ruido al girar" aria-describedby="sf-problema-err"></textarea>
+          <p class="field-error" id="sf-problema-err"></p>
+        </div>
+        <button class="btn btn--whatsapp btn--lg btn--block" type="submit" data-icon-whatsapp>Enviar por WhatsApp</button>
+        <p class="service-form__done" data-service-done hidden role="status"></p>
+      </form>
+    </div>
+  </div>
 </main>
 <!-- @partial:footer -->
 <footer class="site-footer">

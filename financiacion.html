@@ -179,6 +179,39 @@
 </div>
 <!-- /@partial:header -->
 <main id="main" class="page page--financing">
+  <section class="page-hero">
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="Ubicación"><ol><li><a href="index.html">Inicio</a></li><li><span aria-current="page">Financiación</span></li></ol></nav>
+      <h1 class="page-hero__title">Financiación</h1>
+      <p class="page-hero__lead">Pagá en cuotas con tarjeta o con el crédito propio de Marinzaldi. Confirmamos las promociones vigentes por WhatsApp antes de cerrar la compra.</p>
+    </div>
+  </section>
+  <div class="container section">
+    <div class="finance-layout">
+      <section class="finance-sim" aria-labelledby="sim-title">
+        <h2 class="section-title" id="sim-title">Simulá tus cuotas</h2>
+        <div class="finance-sim__inputs">
+          <div class="field">
+            <label for="sim-product">Elegí un producto</label>
+            <select class="select" id="sim-product" data-sim-product><option value="">Otro monto</option></select>
+          </div>
+          <div class="field">
+            <label for="sim-amount">o escribí un monto</label>
+            <input class="input" id="sim-amount" type="number" inputmode="numeric" min="0" step="1000" value="500000" data-sim-amount>
+          </div>
+        </div>
+        <ul class="sim-results" role="list" data-sim-results aria-live="polite"></ul>
+        <p class="finance-note">Valores de ejemplo. Las cuotas, recargos y tarjetas se confirman al momento de la compra.</p>
+      </section>
+      <aside class="own-credit" data-own-credit aria-labelledby="own-title"></aside>
+    </div>
+  </div>
+  <div class="container section section--tight">
+    <div class="section-head"><h2 class="section-title">Planes con tarjeta</h2></div>
+    <div class="table-wrap"><table class="plans-table" data-plans-table></table></div>
+    <h3 class="finance-subtitle">Medios de pago</h3>
+    <ul class="pay-list" role="list" data-pay-list></ul>
+  </div>
 </main>
 <!-- @partial:footer -->
 <footer class="site-footer">

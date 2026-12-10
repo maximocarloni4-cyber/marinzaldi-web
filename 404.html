@@ -2,6 +2,8 @@
 <html lang="es-AR">
 <head>
   <meta charset="utf-8">
+  <script>/* 404 puede servirse en cualquier ruta: fija la base del sitio para que las rutas relativas funcionen. */
+  (function () { var p = location.pathname.split('/'); var b = location.hostname.endsWith('github.io') && p.length > 2 ? '/' + p[1] + '/' : '/'; document.write('<base href="' + b + '">'); })();</script>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
   <title>Página no encontrada | Marinzaldi</title>
@@ -179,6 +181,25 @@
 </div>
 <!-- /@partial:header -->
 <main id="main" class="page page--404">
+  <div class="container notfound">
+    <p class="notfound__code" aria-hidden="true">404</p>
+    <h1 class="notfound__title">No encontramos esta página</h1>
+    <p class="notfound__text">Puede que el enlace esté mal escrito o que la página ya no exista. Buscá lo que necesitás o entrá a un departamento.</p>
+    <form class="pdp-search notfound__search" action="categoria.html" role="search">
+      <label class="visually-hidden" for="nf-q">Buscar productos</label>
+      <input class="input" id="nf-q" name="q" type="search" placeholder="¿Qué estás buscando?">
+      <button class="btn btn--primary" type="submit">Buscar</button>
+    </form>
+    <div class="notfound__links">
+      <a class="chip" href="categoria.html?cat=electrodomesticos">Electrodomésticos</a>
+      <a class="chip" href="categoria.html?cat=climatizacion">Climatización</a>
+      <a class="chip" href="categoria.html?cat=tecnologia">Tecnología</a>
+      <a class="chip" href="categoria.html?cat=hogar-y-bazar">Hogar y bazar</a>
+      <a class="chip" href="categoria.html?cat=muebles">Muebles</a>
+      <a class="chip" href="categoria.html?cat=motos">Motos</a>
+    </div>
+    <a class="btn btn--secondary" href="index.html">Volver al inicio</a>
+  </div>
 </main>
 <!-- @partial:footer -->
 <footer class="site-footer">
