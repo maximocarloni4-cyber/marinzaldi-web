@@ -91,3 +91,20 @@ test('catalogQueryString omite defaults y es simétrica', () => {
   assert.equal(qs, '?cat=tv&q=smart+55&marca=lg&min=10&stock=1&orden=name');
   assert.deepEqual(parseCatalogQuery(new URLSearchParams(qs)).brands, ['lg']);
 });
+
+import { findRelated } from '../assets/js/core/catalog.js';
+
+test('findRelated excluye el propio, prioriza misma categoría y respeta n', () => {
+  const extra = [
+    P(4, 'Heladera Gafa 300 L', 'Gafa', 11, 800000),
+    P(5, 'Lavarropas Gafa 7 kg', 'Gafa', 12, 500000),
+    P(6, 'Heladera Patrick 250 L', 'Patrick', 11, 600000, false),
+  ];
+  const all = [...products, ...extra];
+  const rel = findRelated(all.find((p) => p.id === 2), all, 3, cats);
+  assert.ok(!rel.some((p) => p.id === 2));
+  assert.deepEqual(rel.slice(0, 2).map((p) => p.id), [4, 6]);
+  assert.equal(rel.length, 3);
+  assert.ok([1, 5].includes(rel[2].id));
+  assert.equal(findRelated(all[0], all, 1, cats).length, 1);
+});

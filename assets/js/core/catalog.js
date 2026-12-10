@@ -109,3 +109,15 @@ export function catalogQueryString(state) {
   const qs = p.toString();
   return qs ? `?${qs.replace(/%2C/g, ',')}` : '';
 }
+
+/** Productos relacionados: misma categoría primero, luego mismo departamento; con stock primero. */
+export function findRelated(product, products, n = 4, categories = []) {
+  const catId = product.categories?.[0]?.id;
+  const parentId = categories.find((c) => c.id === catId)?.parent;
+  const deptIds = parentId ? categories.filter((c) => c.parent === parentId).map((c) => c.id) : [];
+  const others = products.filter((p) => p.id !== product.id);
+  const byStock = (list) => [...list].sort((a, b) => Number(!a.is_in_stock) - Number(!b.is_in_stock));
+  const same = byStock(others.filter((p) => p.categories?.some((c) => c.id === catId)));
+  const dept = byStock(others.filter((p) => !same.includes(p) && p.categories?.some((c) => deptIds.includes(c.id))));
+  return [...same, ...dept].slice(0, n);
+}
