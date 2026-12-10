@@ -1,0 +1,12 @@
+{
+  "name": "marinzaldi-web",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Demo de la tienda Marinzaldi (Zavalla y Pérez) — estructura pensada para WordPress/WooCommerce",
+  "scripts": {
+    "test": "node --test \"tests/**/*.test.mjs\"",
+    "sync": "node tools/sync-partials.mjs",
+    "serve": "node tools/serve.mjs"
+  }
+}
