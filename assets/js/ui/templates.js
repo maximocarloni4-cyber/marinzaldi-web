@@ -64,6 +64,7 @@ export function productCard(product, { plans = [], eager = false } = {}) {
     <button type="button" class="btn btn--secondary btn--block add-to-inquiry" data-action="inquiry-add" data-product-id="${product.id}" aria-pressed="false">
       ${icon('plus', { size: 18 })}<span class="add-to-inquiry__label">${inStock ? 'Sumar a mi consulta' : 'Consultar ingreso'}</span>
     </button>
+    <a class="btn btn--secondary btn--block lite-only" href="${url}">Ver producto</a>
   </div>
 </article>`;
 }

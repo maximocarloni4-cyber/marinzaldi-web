@@ -430,3 +430,9 @@ body.has-dialog { overflow: hidden; }
 .product-card__image-link { position: relative; display: block; width: 100%; height: 100%; }
 .product-card__img { position: absolute; inset: 0; background: #fff; }
 .quickview__media img, .pdp__image { width: 100%; height: 100%; max-height: 520px; aspect-ratio: 1; object-fit: contain; background: #fff; }
+/* Edición Vidriera (html.lite): catálogo + ficha + WhatsApp + sucursales, sin listas, comparador ni páginas extra. */
+.lite-only { display: none !important; }
+.lite .lite-only { display: inline-flex !important; }
+.lite [data-action="inquiry-add"], .lite [data-action="favorite-toggle"], .lite [data-action="compare-toggle"],
+.lite [data-action="quickview"], .lite .product-card__tools, .lite [data-action="open-drawer"], .lite .compare-bar, .lite .drawer,
+.lite a[href^="servicio-tecnico"], .lite a[href^="financiacion"], .lite a[href^="marcas"], .lite a[href^="nosotros"], .lite a[href^="comparar"] { display: none !important; }
