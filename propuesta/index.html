@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#2A7590">
+  <title>Marinzaldi · Propuestas de web</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap">
+  <style>
+    :root { --brand: #2A7590; --brand-50: #EAF3F6; --brand-100: #CFE3EA; --brand-700: #17495B; --brand-900: #0C2A35; --accent: #F08A1C; --accent-600: #D9720A; --sun: #F5C400; --ink: #0C2A35; --muted: #4E626B; --line: #D9E4E8; --bg: #F4F7F8; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: "Archivo", system-ui, sans-serif; color: var(--ink); background: var(--bg); line-height: 1.5; -webkit-font-smoothing: antialiased; }
+    a { color: inherit; }
+    .wrap { width: min(1080px, 100% - 40px); margin-inline: auto; }
+    .top { background: var(--brand-900); color: #fff; }
+    .top .wrap { display: flex; align-items: center; gap: 16px; padding-block: 14px; }
+    .top img { height: 44px; width: auto; background: #fff; border-radius: 8px; padding: 4px 8px; }
+    .top strong { display: block; font-size: 1rem; }
+    .top span { font-size: .875rem; opacity: .8; }
+    .hero { padding: 56px 0 32px; }
+    h1 { font-size: clamp(2rem, 5vw, 3.4rem); font-stretch: 118%; font-weight: 800; line-height: 1.05; letter-spacing: -.01em; margin: 0 0 16px; max-width: 16ch; text-wrap: balance; }
+    .lead { font-size: 1.125rem; color: var(--muted); max-width: 60ch; margin: 0; }
+    .plans { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); gap: 24px; padding-bottom: 48px; align-items: start; }
+    .plan { position: relative; background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 28px; display: flex; flex-direction: column; gap: 14px; }
+    .plan--rec { border: 2px solid var(--brand); box-shadow: 0 18px 40px rgba(12, 42, 53, .12); }
+    .plan__flag { position: absolute; top: -13px; left: 24px; background: var(--brand); color: #fff; font-size: .8125rem; font-weight: 700; padding: 3px 12px; border-radius: 999px; }
+    .plan h2 { margin: 0; font-size: 1.75rem; font-stretch: 118%; display: flex; align-items: center; gap: 10px; }
+    .plan h2 b { display: inline-grid; place-items: center; width: 34px; height: 34px; border-radius: 50%; background: var(--brand-50); color: var(--brand-700); font-size: 1rem; }
+    .plan__pitch { margin: 0; color: var(--muted); }
+    .plan ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 8px; }
+    .plan li { padding-left: 26px; position: relative; }
+    .plan li::before { content: ""; position: absolute; left: 4px; top: .55em; width: 10px; height: 6px; border-left: 2px solid var(--brand); border-bottom: 2px solid var(--brand); transform: rotate(-45deg); }
+    .plan li.plus { padding-left: 0; font-weight: 700; }
+    .plan li.plus::before { display: none; }
+    .price { border-top: 1px solid var(--line); padding-top: 16px; display: grid; gap: 2px; }
+    .price__main { font-size: 2.25rem; font-weight: 800; font-stretch: 92%; font-variant-numeric: tabular-nums; line-height: 1.1; }
+    .price__alt { font-weight: 600; }
+    .price__myh { color: var(--muted); font-size: .9375rem; }
+    .btn { display: inline-flex; justify-content: center; align-items: center; gap: 8px; min-height: 48px; padding: 0 20px; border-radius: 10px; font-weight: 700; text-decoration: none; background: var(--brand); color: #fff; transition: background-color .2s; }
+    .btn:hover { background: var(--brand-700); }
+    .plan--rec .btn { background: var(--accent); color: var(--brand-900); }
+    .plan--rec .btn:hover { background: var(--accent-600); }
+    .btn:focus-visible { outline: 3px solid var(--sun); outline-offset: 2px; }
+    .info { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 24px; padding-bottom: 64px; }
+    .info section { background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 24px; }
+    .info h3 { margin: 0 0 10px; font-size: 1.25rem; font-stretch: 112%; }
+    .info p { margin: 0 0 10px; color: var(--muted); }
+    .info ul { margin: 0; padding-left: 18px; display: grid; gap: 6px; }
+    footer { text-align: center; color: var(--muted); font-size: .875rem; padding: 0 0 40px; }
+    @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+  </style>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <img src="../assets/img/brand/logo-marinzaldi.png" alt="Marinzaldi" width="120" height="44">
+      <div><strong>Marinzaldi Hogar, Motos y Muebles</strong><span>Propuesta de sitio web</span></div>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap hero">
+      <h1>Dos propuestas de web para Marinzaldi</h1>
+      <p class="lead">Las dos usan la identidad del local: el azul petróleo y el naranja del logo. Muestran tus productos con foto, precio, cuotas y stock, y llevan cada consulta a tu WhatsApp. Cambia cuánto ayudan al cliente a elegir y comparar. Las dos quedan listas para administrar desde WordPress.</p>
+    </div>
+
+    <div class="wrap plans">
+      <article class="plan">
+        <h2><b>1</b>Vidriera</h2>
+        <p class="plan__pitch">Tu catálogo online, claro y rápido, para que te encuentren y te escriban.</p>
+        <ul>
+          <li>Inicio con carrusel de promociones, categorías, outlet y motos</li>
+          <li>Catálogo con buscador, filtros por categoría, marca y precio</li>
+          <li>Ficha de cada producto con fotos, precio, cuotas, stock y características</li>
+          <li>Botón "Consultar por WhatsApp" en cada producto</li>
+          <li>Sucursales de Zavalla y Pérez con horarios y mapa</li>
+          <li>Pensada para celulares</li>
+          <li>Carga de productos desde el panel de WordPress</li>
+        </ul>
+        <div class="price">
+          <span class="price__main">$420.000</span>
+          <span class="price__alt">o $30.000 por mes</span>
+          <span class="price__myh">+ MyH $20.000 por mes</span>
+        </div>
+        <a class="btn" href="../index.html?v=lite">Ver propuesta</a>
+      </article>
+
+      <article class="plan plan--rec">
+        <span class="plan__flag">Recomendada</span>
+        <h2><b>2</b>Tienda completa</h2>
+        <p class="plan__pitch">Una tienda al nivel de las grandes cadenas, con tu marca y tu atención.</p>
+        <ul>
+          <li class="plus">Todo lo de Vidriera, más:</li>
+          <li>Lista de consulta: el cliente arma su pedido y lo manda entero por WhatsApp</li>
+          <li>Favoritos, vista rápida y comparador de hasta 3 productos</li>
+          <li>Simulador de cuotas con buscador de productos</li>
+          <li>Servicio técnico con formulario que llega por WhatsApp</li>
+          <li>Páginas de Financiación, Marcas y Nosotros</li>
+          <li>Productos relacionados en cada ficha y animaciones suaves</li>
+        </ul>
+        <div class="price">
+          <span class="price__main">$850.000</span>
+          <span class="price__alt">o $50.000 por mes</span>
+          <span class="price__myh">+ MyH $35.000 por mes</span>
+        </div>
+        <a class="btn" href="../index.html?v=full">Ver propuesta</a>
+      </article>
+    </div>
+
+    <div class="wrap info">
+      <section>
+        <h3>MyH: mantenimiento y hosting</h3>
+        <p>Aparte del precio: $20.000 o $35.000 por mes según el plan, tanto en compra como en alquiler.</p>
+        <ul>
+          <li>Hosting: la web siempre en línea.</li>
+          <li>Mantenimiento: actualizaciones y seguridad todos los meses.</li>
+          <li>Soporte: si algo no anda, se resuelve.</li>
+          <li>Cambios chicos: textos, fotos, precios o datos de contacto.</li>
+        </ul>
+      </section>
+      <section>
+        <h3>Diseño y cambios</h3>
+        <ul>
+          <li>El primer diseño es como lo prefieras: se ajusta hasta que te guste, antes de publicar.</li>
+          <li>Un rediseño con la web ya publicada se cotiza aparte.</li>
+          <li>Secciones o funciones nuevas que no estén en el plan también se cotizan.</li>
+        </ul>
+      </section>
+      <section>
+        <h3>Condiciones</h3>
+        <ul>
+          <li>Permanencia mínima: 6 meses. Después sigue mes a mes.</li>
+          <li>Pago: débito automático mensual por Mercado Pago.</li>
+          <li>Baja: con 30 días de aviso.</li>
+          <li>Precios: se actualizan cada 3 meses según la inflación.</li>
+          <li>El dominio es tuyo: queda registrado a tu nombre.</li>
+          <li>Si se deja de pagar, la web se da de baja hasta regularizar.</li>
+          <li>Cambio de plan: se puede subir cuando quieras.</li>
+        </ul>
+      </section>
+    </div>
+  </main>
+  <footer>Las propuestas son demostraciones: productos, precios y fotos son de ejemplo.</footer>
+</body>
+</html>
