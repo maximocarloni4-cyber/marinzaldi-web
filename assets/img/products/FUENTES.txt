@@ -1,2 +1,1 @@
-121 https://listado.mercadolibre.com.ar/lavarropas-drean-lfdr0608lb0 (Lavarropas Drean Lcfdr0608lb 6kg)
-Nota: el filtro correcto es img con _NP_ en el src, después de esperar ~8 s con la pestaña visible; el primer D_ es un banner.
+Fotos tomadas de resultados de búsqueda de Mercado Libre (14/12/2026), solo para la demo. Reemplazar por fotos propias u oficiales de cada marca.

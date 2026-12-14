@@ -13,7 +13,13 @@
       "currency_code": "ARS",
       "currency_minor_unit": 2
     },
-    "images": [],
+    "images": [
+      {
+        "id": 1011,
+        "src": "assets/img/products/101.webp",
+        "alt": "Heladera con freezer cíclica Drean 215 L inox RZD215PVARX0"
+      }
+    ],
     "categories": [
       {
         "id": 11,
@@ -149,7 +155,13 @@
       "currency_code": "ARS",
       "currency_minor_unit": 2
     },
-    "images": [],
+    "images": [
+      {
+        "id": 1021,
+        "src": "assets/img/products/102.webp",
+        "alt": "Heladera No Frost Samsung 299 L inverter con dispenser RT29K577J"
+      }
+    ],
     "categories": [
       {
         "id": 11,
@@ -277,7 +289,13 @@
       "currency_code": "ARS",
       "currency_minor_unit": 2
     },
-    "images": [],
+    "images": [
+      {
+        "id": 1031,
+        "src": "assets/img/products/103.webp",
+        "alt": "Heladera No Frost Whirlpool 407 L inverter WRM42MB"
+      }
+    ],
     "categories": [
       {
         "id": 11,
@@ -515,7 +533,13 @@
       "currency_code": "ARS",
       "currency_minor_unit": 2
     },
-    "images": [],
+    "images": [
+      {
+        "id": 1221,
+        "src": "assets/img/products/122.webp",
+        "alt": "Lavasecarropas Samsung 11 kg / 7 kg con IA WD11T504"
+      }
+    ],
     "categories": [
       {
         "id": 12,
@@ -635,7 +659,13 @@
       "currency_code": "ARS",
       "currency_minor_unit": 2
     },
-    "images": [],
+    "images": [
+      {
+        "id": 1311,
+        "src": "assets/img/products/131.webp",
+        "alt": "Cocina Escorial Candor S2 4 hornallas gas natural blanca"
+      }
+    ],
     "categories": [
       {
         "id": 13,
@@ -747,7 +777,13 @@
       "currency_code": "ARS",
       "currency_minor_unit": 2
     },
-    "images": [],
+    "images": [
+      {
+        "id": 1321,
+        "src": "assets/img/products/132.webp",
+        "alt": "Cocina Sirena multigas 4 hornallas con visor CG2025 blanca"
+      }
+    ],
     "categories": [
       {
         "id": 13,
@@ -851,7 +887,13 @@
       "currency_code": "ARS",
       "currency_minor_unit": 2
     },
-    "images": [],
+    "images": [
+      {
+        "id": 2111,
+        "src": "assets/img/products/211.webp",
+        "alt": "Aire acondicionado BGH split inverter frío/calor 4600 frigorías"
+      }
+    ],
     "categories": [
       {
         "id": 21,
@@ -955,7 +997,13 @@
       "currency_code": "ARS",
       "currency_minor_unit": 2
     },
-    "images": [],
+    "images": [
+      {
+        "id": 2121,
+        "src": "assets/img/products/212.webp",
+        "alt": "Aire acondicionado Surrey split inverter frío/calor 3096 frigorías"
+      }
+    ],
     "categories": [
       {
         "id": 21,
@@ -1059,7 +1107,13 @@
       "currency_code": "ARS",
       "currency_minor_unit": 2
     },
-    "images": [],
+    "images": [
+      {
+        "id": 2211,
+        "src": "assets/img/products/221.webp",
+        "alt": "Calefactor Volcan tiro balanceado 3800 kcal multigas"
+      }
+    ],
     "categories": [
       {
         "id": 22,
@@ -1163,7 +1217,13 @@
       "currency_code": "ARS",
       "currency_minor_unit": 2
     },
-    "images": [],
+    "images": [
+      {
+        "id": 2221,
+        "src": "assets/img/products/222.webp",
+        "alt": "Calefactor Coppens Uniqo 3500 tiro balanceado salida concéntrica"
+      }
+    ],
     "categories": [
       {
         "id": 22,
@@ -1267,7 +1327,13 @@
       "currency_code": "ARS",
       "currency_minor_unit": 2
     },
-    "images": [],
+    "images": [
+      {
+        "id": 3111,
+        "src": "assets/img/products/311.webp",
+        "alt": "Smart TV Samsung 50\" 4K UHD 50U8000F"
+      }
+    ],
     "categories": [
       {
         "id": 31,
@@ -1379,7 +1445,13 @@
       "currency_code": "ARS",
       "currency_minor_unit": 2
     },
-    "images": [],
+    "images": [
+      {
+        "id": 3121,
+        "src": "assets/img/products/312.webp",
+        "alt": "Smart TV TCL 50\" QLED Full HD Google TV 50S5K"
+      }
+    ],
     "categories": [
       {
         "id": 31,
@@ -1491,7 +1563,13 @@
       "currency_code": "ARS",
       "currency_minor_unit": 2
     },
-    "images": [],
+    "images": [
+      {
+        "id": 3131,
+        "src": "assets/img/products/313.webp",
+        "alt": "Smart TV Noblex 50\" 4K Google TV DV50X8580"
+      }
+    ],
     "categories": [
       {
         "id": 31,
@@ -1603,7 +1681,13 @@
       "currency_code": "ARS",
       "currency_minor_unit": 2
     },
-    "images": [],
+    "images": [
+      {
+        "id": 3211,
+        "src": "assets/img/products/321.webp",
+        "alt": "Parlante portátil JBL Flip 6 rojo"
+      }
+    ],
     "categories": [
       {
         "id": 32,
@@ -1699,7 +1783,13 @@
       "currency_code": "ARS",
       "currency_minor_unit": 2
     },
-    "images": [],
+    "images": [
+      {
+        "id": 3221,
+        "src": "assets/img/products/322.webp",
+        "alt": "Parlante portátil JBL Charge 6 45 W rojo"
+      }
+    ],
     "categories": [
       {
         "id": 32,
@@ -1795,7 +1885,13 @@
       "currency_code": "ARS",
       "currency_minor_unit": 2
     },
-    "images": [],
+    "images": [
+      {
+        "id": 3311,
+        "src": "assets/img/products/331.webp",
+        "alt": "Celular Samsung Galaxy A26 5G 128 GB verde"
+      }
+    ],
     "categories": [
       {
         "id": 33,
@@ -1907,7 +2003,13 @@
       "currency_code": "ARS",
       "currency_minor_unit": 2
     },
-    "images": [],
+    "images": [
+      {
+        "id": 3321,
+        "src": "assets/img/products/332.webp",
+        "alt": "Celular Motorola Moto G85 5G 256 GB 8 GB RAM"
+      }
+    ],
     "categories": [
       {
         "id": 33,
@@ -2003,7 +2105,13 @@
       "currency_code": "ARS",
       "currency_minor_unit": 2
     },
-    "images": [],
+    "images": [
+      {
+        "id": 4111,
+        "src": "assets/img/products/411.webp",
+        "alt": "Termo Stanley Classic 950 ml con tapón cebador Black 2.0"
+      }
+    ],
     "categories": [
       {
         "id": 41,
@@ -2099,7 +2207,13 @@
       "currency_code": "ARS",
       "currency_minor_unit": 2
     },
-    "images": [],
+    "images": [
+      {
+        "id": 4121,
+        "src": "assets/img/products/412.webp",
+        "alt": "Termo Stanley Mate System 800 ml negro"
+      }
+    ],
     "categories": [
       {
         "id": 41,
@@ -2195,7 +2309,13 @@
       "currency_code": "ARS",
       "currency_minor_unit": 2
     },
-    "images": [],
+    "images": [
+      {
+        "id": 4211,
+        "src": "assets/img/products/421.webp",
+        "alt": "Microondas Drean 20 L blanco HMD20ARBB0"
+      }
+    ],
     "categories": [
       {
         "id": 42,
@@ -2299,7 +2419,13 @@
       "currency_code": "ARS",
       "currency_minor_unit": 2
     },
-    "images": [],
+    "images": [
+      {
+        "id": 4221,
+        "src": "assets/img/products/422.webp",
+        "alt": "Pava eléctrica Smartlife digital 1,7 L con control de temperatura"
+      }
+    ],
     "categories": [
       {
         "id": 42,
@@ -2395,7 +2521,13 @@
       "currency_code": "ARS",
       "currency_minor_unit": 2
     },
-    "images": [],
+    "images": [
+      {
+        "id": 4311,
+        "src": "assets/img/products/431.webp",
+        "alt": "Secador de pelo Philips DryCare 2200 W iónico BHD274/00"
+      }
+    ],
     "categories": [
       {
         "id": 43,
@@ -2491,7 +2623,13 @@
       "currency_code": "ARS",
       "currency_minor_unit": 2
     },
-    "images": [],
+    "images": [
+      {
+        "id": 4321,
+        "src": "assets/img/products/432.webp",
+        "alt": "Secador de pelo Philips ThermoProtect 1600 W BHD302/10"
+      }
+    ],
     "categories": [
       {
         "id": 43,
@@ -2587,7 +2725,13 @@
       "currency_code": "ARS",
       "currency_minor_unit": 2
     },
-    "images": [],
+    "images": [
+      {
+        "id": 6111,
+        "src": "assets/img/products/611.webp",
+        "alt": "Placard Madesa Mónaco 3 puertas corredizas 170 cm blanco"
+      }
+    ],
     "categories": [
       {
         "id": 61,
@@ -2683,7 +2827,13 @@
       "currency_code": "ARS",
       "currency_minor_unit": 2
     },
-    "images": [],
+    "images": [
+      {
+        "id": 6121,
+        "src": "assets/img/products/612.webp",
+        "alt": "Rack de TV flotante Koa Home 190 cm negro y madera"
+      }
+    ],
     "categories": [
       {
         "id": 61,
@@ -2779,7 +2929,13 @@
       "currency_code": "ARS",
       "currency_minor_unit": 2
     },
-    "images": [],
+    "images": [
+      {
+        "id": 5111,
+        "src": "assets/img/products/511.webp",
+        "alt": "Moto Motomel Blitz 110 Full 0 km"
+      }
+    ],
     "categories": [
       {
         "id": 51,
@@ -2891,7 +3047,13 @@
       "currency_code": "ARS",
       "currency_minor_unit": 2
     },
-    "images": [],
+    "images": [
+      {
+        "id": 5121,
+        "src": "assets/img/products/512.webp",
+        "alt": "Moto Motomel DLX Deluxe 110 con CBS 0 km"
+      }
+    ],
     "categories": [
       {
         "id": 51,
@@ -3003,7 +3165,13 @@
       "currency_code": "ARS",
       "currency_minor_unit": 2
     },
-    "images": [],
+    "images": [
+      {
+        "id": 5131,
+        "src": "assets/img/products/513.webp",
+        "alt": "Moto Bajaj Boxer BM 150 0 km"
+      }
+    ],
     "categories": [
       {
         "id": 51,
