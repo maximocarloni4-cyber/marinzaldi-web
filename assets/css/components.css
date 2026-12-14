@@ -426,3 +426,7 @@ body.has-dialog { overflow: hidden; }
 .drawer__body, .mobile-nav__body, .dialog, .filters__body { overscroll-behavior: contain; }
 .compare-bar { padding-bottom: env(safe-area-inset-bottom); }
 .wa-float { margin-bottom: env(safe-area-inset-bottom); }
+/* Fotos reales: el link llena el cuadro y la imagen se ajusta sin deformar ni estirar la tarjeta. */
+.product-card__image-link { position: relative; display: block; width: 100%; height: 100%; }
+.product-card__img { position: absolute; inset: 0; background: #fff; }
+.quickview__media img, .pdp__image { width: 100%; height: 100%; max-height: 520px; aspect-ratio: 1; object-fit: contain; background: #fff; }
