@@ -61,7 +61,10 @@ export function init(ctx) {
   // Destacados
   const grid = $('[data-grid="featured"]');
   grid.innerHTML = skeletonCards(8);
-  const featured = products.filter((p) => p.extensions?.marinzaldi?.featured).slice(0, 10);
+  // Vidriera: todos los productos juntos en el inicio, sin outlet ni destacados.
+  const lite = document.documentElement.classList.contains('lite');
+  if (lite) $('#featured-title').textContent = 'Nuestros productos';
+  const featured = lite ? products : products.filter((p) => p.extensions?.marinzaldi?.featured).slice(0, 10);
   grid.innerHTML = featured.map((p) => productCard(p, { plans })).join('');
 
   // Por qué Marinzaldi

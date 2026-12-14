@@ -4,6 +4,7 @@ const gsapReady = () => typeof window.gsap !== 'undefined' && !reduce();
 
 /** Aparición escalonada de elementos la primera vez que entran en pantalla. */
 export function reveal(targets, { y = 18, stagger = 0.06, start = 'top 88%' } = {}) {
+  if (document.documentElement.classList.contains('lite')) return; // Vidriera: sin animaciones de entrada
   const els = typeof targets === 'string' ? [...document.querySelectorAll(targets)] : [...targets];
   if (!els.length || !gsapReady()) return;
   const { gsap } = window;
@@ -19,6 +20,7 @@ export function reveal(targets, { y = 18, stagger = 0.06, start = 'top 88%' } = 
 
 /** Secuencia de entrada del primer pantallazo: un único momento orquestado. */
 export function intro(root) {
+  if (document.documentElement.classList.contains('lite')) return;
   if (!root || !gsapReady()) return;
   const { gsap } = window;
   const slide = root.querySelector('.hero-slide.is-active') ?? root.querySelector('.hero-slide');

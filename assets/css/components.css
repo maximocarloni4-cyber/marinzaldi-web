@@ -436,3 +436,17 @@ body.has-dialog { overflow: hidden; }
 .lite [data-action="inquiry-add"], .lite [data-action="favorite-toggle"], .lite [data-action="compare-toggle"],
 .lite [data-action="quickview"], .lite .product-card__tools, .lite [data-action="open-drawer"], .lite .compare-bar, .lite .drawer,
 .lite a[href^="servicio-tecnico"], .lite a[href^="financiacion"], .lite a[href^="marcas"], .lite a[href^="nosotros"], .lite a[href^="comparar"] { display: none !important; }
+/* Vidriera: estética más simple y plana, todo en el inicio, sin outlet ni ofertas. */
+.lite-block { display: none; }
+.lite .lite-block { display: block; }
+.lite .topbar, .lite .mega, .lite .mainnav__outlet, .lite .mobile-nav__link--outlet, .lite a[href*="oferta=1"],
+.lite [data-hero], .lite section[aria-labelledby="outlet-title"], .lite .motos, .lite .why, .lite section[aria-labelledby="brands-title"],
+.lite .badge--sale, .lite .price del, .lite label.check:has(input[name="oferta"]), .lite .product-card__image-link .product-card__img--alt { display: none !important; }
+.lite .mainnav { background: #fff; border-bottom: 1px solid var(--brand-100); }
+.lite .mainnav a, .lite .mainnav button { color: var(--brand-700); }
+.lite .product-card { box-shadow: none; border: 1px solid var(--brand-100); border-radius: 6px; }
+.lite .product-card:hover { transform: none; box-shadow: none; border-color: var(--brand-500); }
+.lite-hero { padding-block: var(--space-7, 48px) var(--space-5, 24px); }
+.lite-hero__title { margin: 0 0 var(--space-3); font-size: clamp(1.75rem, 4vw, 2.6rem); line-height: 1.1; max-width: 22ch; text-wrap: balance; color: var(--brand-900); }
+.lite-hero__text { margin: 0 0 var(--space-4); max-width: 56ch; color: var(--ink-700, #3d5059); }
+.lite-hero__actions { display: flex; flex-wrap: wrap; gap: var(--space-3); }
