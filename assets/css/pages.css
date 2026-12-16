@@ -58,7 +58,10 @@
 .cat-tile:hover { border-color: var(--brand-500); transform: translateY(-2px); }
 .cat-tile__icon { width: 64px; height: 64px; border-radius: 50%; overflow: hidden; background: var(--surface-50); }
 .cat-tile__icon img { width: 100%; height: 100%; transform: scale(1.5); }
-.cat-tile__name { font-size: var(--fs-sm); font-weight: 600; line-height: 1.25; }
+.cat-tile__icon--photo { width: 80px; height: 80px; border-radius: var(--radius-sm); background: #fff; }
+.cat-tile__icon--photo img { transform: none; object-fit: contain; }
+.cat-tile { min-width: 0; }
+.cat-tile__name { font-size: var(--fs-sm); font-weight: 600; line-height: 1.25; max-width: 100%; overflow-wrap: break-word; hyphens: auto; -webkit-hyphens: auto; }
 
 /* ---------- Fila de productos ---------- */
 .rail { position: relative; }

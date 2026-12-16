@@ -45,11 +45,15 @@ export function init(ctx) {
 
   // Categorías (hojas)
   const leaves = categories.filter((c) => c.parent !== 0);
-  $('[data-cat-tiles]').innerHTML = leaves.map((c) => `
+  $('[data-cat-tiles]').innerHTML = leaves.map((c) => {
+    const pic = products.find((p) => p.images?.length && p.categories?.some((pc) => pc.slug === c.slug));
+    const src = pic ? pic.images[0].src : `assets/img/placeholders/${c.icon}.svg`;
+    return `
     <li><a class="cat-tile" href="${categoryUrl(c.slug)}">
-      <span class="cat-tile__icon"><img src="assets/img/placeholders/${e(c.icon)}.svg" alt="" width="800" height="800" loading="lazy"></span>
-      <span class="cat-tile__name">${e(c.name)}</span>
-    </a></li>`).join('');
+      <span class="cat-tile__icon${pic ? ' cat-tile__icon--photo' : ''}"><img src="${e(src)}" alt="" width="128" height="128" loading="lazy"></span>
+      <span class="cat-tile__name">${e(c.name).replace(/electrodomésticos/gi, (w) => `${w.slice(0, 12)}&shy;${w.slice(12)}`)}</span>
+    </a></li>`;
+  }).join('');
 
   // Outlet y motos
   const outlet = products.filter((p) => discountPercent(p.prices) !== null)
