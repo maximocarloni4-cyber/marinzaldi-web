@@ -43,10 +43,12 @@ export function init(ctx) {
   initCarousel(hero);
   intro(hero);
 
-  // Categorías (hojas)
+  // Categorías (hojas). TILE_PICKS elige qué producto ilustra cada categoría.
+  const TILE_PICKS = { 'motos-0km': 512 };
   const leaves = categories.filter((c) => c.parent !== 0);
   $('[data-cat-tiles]').innerHTML = leaves.map((c) => {
-    const pic = products.find((p) => p.images?.length && p.categories?.some((pc) => pc.slug === c.slug));
+    const inCat = products.filter((p) => p.images?.length && p.categories?.some((pc) => pc.slug === c.slug));
+    const pic = inCat.find((p) => p.id === TILE_PICKS[c.slug]) || inCat[0];
     const src = pic ? pic.images[0].src : `assets/img/placeholders/${c.icon}.svg`;
     return `
     <li><a class="cat-tile" href="${categoryUrl(c.slug)}">
